@@ -4,7 +4,7 @@ layout: "landing"
 translationKey: "carbon-fiber-mold-making-service"
 hero_image: "/images/carbon-fiber-mold-tooling-multi-cavity.webp"
 image_alt: "Multi-cavity aluminium moulds machined in-house for carbon fiber tube production"
-description: "Carbon fiber mold making service with CNC plug machining, composite, aluminum and steel molds, class-A polish, and vacuum integrity testing. ISO 9001 since 2013."
+description: "Carbon fiber mold making with CNC plug machining, composite, aluminum and steel molds, class-A polishing and vacuum integrity testing."
 sections:
   - hero
   - capabilities
@@ -20,7 +20,7 @@ schema:
     - question: "What is the difference between a composite, aluminum, and steel mold?"
       answer: "Composite molds are cheap and fast, match the part's thermal expansion, and suit prepreg and moderate volumes. Aluminum molds give better heat transfer and longer life for hundreds of parts. Steel molds withstand the highest temperatures, pressures, and tens of thousands of cycles but cost the most to machine."
     - question: "How do you achieve a class-A polished mold surface?"
-      answer: "We start with a precision-machined plug, apply tooling gelcoat, then build the mold laminate and progressively polish the cavity through ascending grits to a镜面 finish. Surface readings are checked before release so the molded part needs no filler before paint or clear coat."
+      answer: "We start with a precision-machined plug, apply tooling gelcoat, then build the mold laminate and progressively polish the cavity through ascending grits to a mirror finish. Surface readings are checked before release so the molded part needs no filler before paint or clear coat."
     - question: "Why does thermal expansion matching matter for carbon molds?"
       answer: "If the mold and part expand differently under cure heat, the part can warp or bind on release. Composite tooling expands close to the carbon part, reducing distortion. Aluminum and steel need engineered clearances or heated control so the part stays dimensionally true through the cycle."
     - question: "How long does a carbon fiber production mold last?"
@@ -190,7 +190,7 @@ This clear ownership and transfer policy removes the ambiguity that often surrou
 
 Our tooling supports UAV shell and arm production, aerospace brackets and fairings, motorsport bodywork and aero devices, robotics enclosures, and medical housings. Cosmetic programs demand class-A polish; structural programs demand dimensional repeatability; high-rate programs demand mold life. Our **carbon fiber mold making service** scales the tool specification to the real production need rather than over- or under-building it.
 
-For the full program, visit our [carbon fiber mold making service](https://techcarbonworks.com/carbon-fiber-mold-making-service/) main page, and the [carbon fiber manufacturing blog](https://techcarbonworks.com/carbon-fiber-manufacturing-blog/) covers recent tooling projects. Begin with our [carbon fiber manufacturing services](/carbon-fiber-manufacturing-services/) overview or the [custom carbon fiber parts manufacturer](/custom-carbon-fiber-parts-manufacturer/) profile. Related programs: [CNC machining carbon fiber parts](/cnc-machining-carbon-fiber-parts/), [carbon fiber prototyping services](/carbon-fiber-prototyping-services/), [aerospace carbon fiber parts](/aerospace-carbon-fiber-parts-manufacturer/), [motorsport carbon fiber parts](/motorsport-carbon-fiber-parts-manufacturer/), [UAV carbon fiber components](/uav-carbon-fiber-components-manufacturer/), and [robotics carbon fiber parts](/robotics-carbon-fiber-parts-manufacturer/).
+For the full program, visit our [carbon fiber mold making service](https://techcarbonworks.com/carbon-fiber-mold-making-service/) main page, and the [carbon fiber manufacturing blog](/blog/) covers recent tooling projects. Begin with our [carbon fiber manufacturing services](/carbon-fiber-manufacturing-services/) overview or the [custom carbon fiber parts manufacturer](/custom-carbon-fiber-parts-manufacturer/) profile. Related programs: [CNC machining carbon fiber parts](/cnc-machining-carbon-fiber-parts/), [carbon fiber prototyping services](/carbon-fiber-prototyping-services/), [aerospace carbon fiber parts](/aerospace-carbon-fiber-parts-manufacturer/), [motorsport carbon fiber parts](/motorsport-carbon-fiber-parts-manufacturer/), [UAV carbon fiber components](/uav-carbon-fiber-components-manufacturer/), and [robotics carbon fiber parts](/robotics-carbon-fiber-parts-manufacturer/).
 
 ## Why TechCarbonWorks
 

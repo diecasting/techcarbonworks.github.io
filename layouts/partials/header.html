@@ -1,7 +1,7 @@
 {{- /* header.html — Site navigation header */ -}}
 <header class="site-header">
   <nav class="nav-container">
-    <a href="{{ .Site.BaseURL | relLangURL }}" class="nav-logo">
+    <a href="{{ .Site.Home.RelPermalink }}" class="nav-logo">
       {{ .Site.Title }}
     </a>
     <button class="nav-toggle" aria-label="{{ i18n "toggleMenu" }}" onclick="this.parentElement.classList.toggle('nav-open')">

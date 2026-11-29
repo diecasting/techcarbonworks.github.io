@@ -4,7 +4,7 @@ layout: "landing"
 translationKey: "carbon-fiber-shapes"
 hero_image: "/images/carbon-fiber-shapes-hub-hero.webp"
 image_alt: "Machined carbon fiber tubes, plates and custom profiles showing typical carbon fiber shapes"
-description: "TechCarbonWorks manufactures custom carbon fiber shapes and profiles — tubes, sheets, plates and bespoke sections — to engineering drawings, with molding, CNC trimming, autoclave cure and full inspection for customers in the US, Europe and Australia."
+description: "Custom carbon fiber shapes and profiles built to drawing: tubes, sheets, plates and bespoke sections with molding, CNC trimming and inspection."
 sections:
   - hero
   - capabilities

@@ -1,0 +1,18 @@
+{{- /* Localize absolute internal links for translated pages when a translated
+   target exists. English-only resources such as blog articles keep their
+   original English URL. */ -}}
+{{- $destination := .Destination -}}
+{{- $href := $destination -}}
+{{- $parts := urls.Parse $destination -}}
+{{- $base := urls.Parse site.BaseURL -}}
+{{- $relativeInternal := and (hasPrefix $destination "/") (not (hasPrefix $destination "//")) -}}
+{{- $absoluteInternal := and (in (slice "http" "https") $parts.Scheme) (eq $parts.Host $base.Host) -}}
+{{- if or $relativeInternal $absoluteInternal -}}
+  {{- $lookupPath := strings.TrimSuffix "/" $parts.Path -}}
+  {{- with site.GetPage $lookupPath -}}
+    {{- $href = .RelPermalink -}}
+    {{- with $parts.RawQuery }}{{ $href = printf "%s?%s" $href . }}{{ end -}}
+    {{- with $parts.Fragment }}{{ $href = printf "%s#%s" $href . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $href }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>

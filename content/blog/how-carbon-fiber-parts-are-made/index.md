@@ -1,5 +1,5 @@
 ---
-title: "How Carbon Fiber Parts Are Made: From Prepreg Roll to Finished Component"
+title: "How Carbon Fiber Parts Are Made"
 date: 2026-07-22
 draft: false
 description: "Walk through how carbon fiber parts are made: freezer storage, kitting, layup, vacuum bagging, autoclave cure, demold, CNC trim and inspection."

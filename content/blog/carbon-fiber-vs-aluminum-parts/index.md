@@ -1,5 +1,5 @@
 ---
-title: "Carbon Fiber vs Aluminum Parts: Strength, Weight and Cost Compared"
+title: "Carbon Fiber vs Aluminum Parts: A Buyer's Guide"
 date: 2026-07-20
 draft: false
 description: "Compare carbon fiber vs aluminum parts on specific stiffness, fatigue, thermal expansion and cost per part across production volumes for B2B buyers."

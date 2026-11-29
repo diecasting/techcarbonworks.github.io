@@ -1,0 +1,18 @@
+{{- $lang := .Page.Language.Lang -}}
+{{- $org := hugo.Data.schema.organization -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "{{ printf "%s#website" .Site.BaseURL | safeJS }}",
+  "name": "{{ .Site.Title | safeJS }}",
+  "alternateName": "{{ (index $org $lang).site_title | safeJS }}",
+  {{ with (index $org $lang).description }}"description": "{{ . | safeJS }}",{{ end }}
+  "url": "{{ .Site.BaseURL | safeJS }}",
+  {{ with .Site.Language.Params.locale }}"inLanguage": "{{ . | safeJS }}",{{ end }}
+  "publisher": {
+    "@type": "Organization",
+    "@id": "{{ printf "%s#organization" .Site.BaseURL | safeJS }}"
+  }
+}
+</script>

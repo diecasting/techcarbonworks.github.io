@@ -3,7 +3,7 @@ title: "Custom Carbon Fiber Parts Manufacturer"
 layout: "landing"
 translationKey: "home"
 hero_image: "/images/hero-carbon-fiber-manufacturing.webp"
-description: "TechCarbonWorks is a custom carbon fiber parts manufacturer founded in 2013 in Huizhou, China, serving the US, Europe and Australia with ISO 9001 prepreg molding and CNC machining."
+description: "Custom carbon fiber parts manufacturer in Huizhou since 2013, serving the US, Europe and Australia with ISO 9001 prepreg molding and CNC machining."
 sections:
   - hero
   - capabilities
@@ -31,7 +31,7 @@ schema:
 ---
 ## About TechCarbonWorks
 
-TechCarbonWorks is a **custom carbon fiber parts manufacturer** founded in 2013 in Huizhou, China, and we have spent nearly two decades building one of the most complete composite fabrication operations in the Pearl River Delta. We serve engineering teams and sourcing managers across the United States, Europe and Australia who need high-performance carbon fiber components built to print, to tolerance and to schedule. Unlike brokers who resell parts made by unknown subcontractors, we own the entire manufacturing chain: tooling design, mold making, prepreg layup, autoclave curing, CNC machining and final inspection all happen under one roof.
+TechCarbonWorks is a **custom carbon fiber parts manufacturer** founded in 2013 in Huizhou, China, and has spent more than a decade building one of the most complete composite fabrication operations in the Pearl River Delta. We serve engineering teams and sourcing managers across the United States, Europe and Australia who need high-performance carbon fiber components built to print, to tolerance and to schedule. Unlike brokers who resell parts made by unknown subcontractors, we own the entire manufacturing chain: tooling design, mold making, prepreg layup, autoclave curing, CNC machining and final inspection all happen under one roof.
 
 When you specify a custom carbon fiber part, you are really specifying a system of material, process and quality discipline. A component that looks correct on the outside can fail in service if the fiber volume fraction is wrong, the cure cycle was off, or the layup sequence introduced hidden voids. That is why our customers choose a vertically integrated custom carbon fiber parts manufacturer rather than juggling multiple vendors. We take responsibility for the outcome from the first laminate ply to the final dimensional report.
 
@@ -214,7 +214,7 @@ We also pay attention to the chemicals in our process. Vacuum bagging films, rel
 
 Exporting precision composite parts is a discipline in its own right. Cured carbon fiber is light but brittle at edges, and a poorly packed shipment can undo weeks of careful manufacturing. We engineer packaging per part geometry: custom foam cavities, rigid corrugated or plywood cases, edge protection and desiccant for humidity-sensitive destinations. For large or high-value orders we use reusable transit frames that customers can return, reducing both cost and waste.
 
-On the logistics side, we quote to the Incoterms that suit each program, from EXW Huizhou to DDP at a customer warehouse in Germany or Illinois. We prepare export documentation, commercial invoices, packing lists and material certificates so that customs clearance proceeds without delay. Our team coordinates with freight forwarders experienced in composite and aerospace shipments, and we track consignments to destination. Because we act as a single accountable custom carbon fiber parts manufacturer, there is no finger-pointing between a mold shop, a curing subcontractor and a shipper — one supplier owns the outcome from ply to port. Further background on our export practices appears on the [carbon fiber manufacturing blog](https://techcarbonworks.com/carbon-fiber-manufacturing-blog/) at our main site.
+On the logistics side, we quote to the Incoterms that suit each program, from EXW Huizhou to DDP at a customer warehouse in Germany or Illinois. We prepare export documentation, commercial invoices, packing lists and material certificates so that customs clearance proceeds without delay. Our team coordinates with freight forwarders experienced in composite and aerospace shipments, and we track consignments to destination. Because we act as a single accountable custom carbon fiber parts manufacturer, there is no finger-pointing between a mold shop, a curing subcontractor and a shipper — one supplier owns the outcome from ply to port. Further background on our export practices appears on the [carbon fiber manufacturing blog](/blog/) at our main site.
 
 ## From Prototype to Production: A Case Walkthrough
 
@@ -230,4 +230,4 @@ If your program spans more than one process, explore our dedicated service pages
 
 If you are evaluating a custom carbon fiber parts manufacturer for an upcoming program, we welcome the conversation. Send your drawings, target volumes and performance requirements, and we will return a transparent quotation with a realistic lead-time schedule. Our engineers are happy to review design for manufacturability before you commit to tooling.
 
-For a direct technical discussion, contact Hank at **hank@techcarbonworks.com**. You can also learn more on our main site at [TechCarbonWorks](https://techcarbonworks.com/) or read process deep-dives on our [carbon fiber manufacturing blog](https://techcarbonworks.com/carbon-fiber-manufacturing-blog/). Since 2013 we have helped teams in the US, Europe and Australia turn carbon fiber concepts into reliable, lightweight production parts — and we look forward to supporting your next build.
+For a direct technical discussion, contact Hank at **hank@techcarbonworks.com**. You can also learn more on our main site at [TechCarbonWorks](https://techcarbonworks.com/) or read process deep-dives on our [carbon fiber manufacturing blog](/blog/). Since 2013 we have helped teams in the US, Europe and Australia turn carbon fiber concepts into reliable, lightweight production parts — and we look forward to supporting your next build.

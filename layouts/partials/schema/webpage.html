@@ -1,0 +1,20 @@
+{{- /* schema/webpage.html — WebPage JSON-LD for supporting and index pages. */ -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ printf "%s#webpage" .Permalink | safeJS }}",
+  "url": "{{ .Permalink | safeJS }}",
+  "name": "{{ .Title | plainify | safeJS }}",
+  {{ with .Description }}"description": "{{ . | safeJS }}",{{ end }}
+  {{ with .Site.Language.Params.locale }}"inLanguage": "{{ . | safeJS }}",{{ end }}
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "{{ printf "%s#website" .Site.BaseURL | safeJS }}"
+  },
+  "about": {
+    "@type": "Organization",
+    "@id": "{{ printf "%s#organization" .Site.BaseURL | safeJS }}"
+  }
+}
+</script>

@@ -11,7 +11,6 @@
 {{- $org := hugo.Data.schema.organization -}}
 {{- $mfg := hugo.Data.schema.manufacturing -}}
 {{- $services := hugo.Data.schema.services -}}
-{{- $products := hugo.Data.schema.products -}}
 {{- $industries := hugo.Data.schema.industries -}}
 {{- $locations := hugo.Data.schema.locations -}}
 {{- $certs := hugo.Data.schema.certifications -}}
@@ -34,66 +33,40 @@
   {{ partial "schema/organization.html" . -}}
 
   {{- .Scratch.Set "schema_website_emitted" true -}}
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": "{{ printf "%s#website" .Site.BaseURL | safeJS }}",
-    "name": "{{ .Site.Title | safeJS }}",
-    "alternateName": "{{ (index $org $lang).site_title | safeJS }}",
-    {{ with (index $org $lang).description }}"description": "{{ . | safeJS }}",{{ end }}
-    "url": "{{ .Site.BaseURL | safeJS }}",
-    {{ with .Site.Language.Params.locale }}"inLanguage": "{{ . | safeJS }}",{{ end }}
-    "publisher": {
-      "@type": "Organization",
-      "@id": "{{ printf "%s#organization" .Site.BaseURL | safeJS }}"
-    }
-  }
-  </script>
+  {{ partial "schema/website.html" . }}
 
   {{- /* Geo entity: Place + areaServed industries */ -}}
   {{ partial "schema/geo-entity.html" . -}}
 
 {{- else -}}
-  {{- /* NON-HOMEPAGE: Detect applicable entities (Service + Product may coexist) */ -}}
-  {{- .Scratch.Set "schema_page_type" "article" -}}
+  {{- /* NON-HOMEPAGE: Service pages, blog articles and supporting WebPages. */ -}}
+  {{- .Scratch.Set "schema_page_type" "webpage" -}}
   {{- .Scratch.Set "schema_matched_service" "" -}}
-  {{- .Scratch.Set "schema_matched_product" "" -}}
-  {{- .Scratch.Set "schema_matched_product_list" slice -}}
 
   {{- with .File -}}
     {{- $dir := strings.TrimSuffix "/" (replace .Dir "\\" "/") -}}
     {{- $sectionPath := printf "/%s/" $dir -}}
     {{- $matchedSvcs := where $services.services "url_path" $sectionPath -}}
-    {{- $matchedProds := where $products.products "url_path" $sectionPath -}}
     {{- if ne $dir "blog" -}}
       {{- if gt (len $matchedSvcs) 0 -}}
         {{- $.Scratch.Set "schema_page_type" "service" -}}
         {{- $.Scratch.Set "schema_matched_service" (index $matchedSvcs 0).id -}}
       {{- end -}}
-      {{- if gt (len $matchedProds) 0 -}}
-        {{- $.Scratch.Set "schema_matched_product_list" $matchedProds -}}
-      {{- end -}}
     {{- end -}}
   {{- end -}}
 
   {{- $svcID := .Scratch.Get "schema_matched_service" -}}
-  {{- $prodList := .Scratch.Get "schema_matched_product_list" -}}
 
-  {{- /* Service entity (unchanged when matched) */ -}}
+  {{- /* Service entity when the URL is registered in the service catalog. */ -}}
   {{- if $svcID -}}
     {{ partial "schema/service.html" . -}}
   {{- end -}}
 
-  {{- /* Product entities — all matched products, coexist with Service */ -}}
-  {{- range $prodList -}}
-    {{- $.Scratch.Set "schema_matched_product" .id -}}
-    {{ partial "schema/product.html" $ -}}
-  {{- end -}}
-
-  {{- /* Article fallback only when neither Service nor Product matched */ -}}
-  {{- if and (not $svcID) (eq (len $prodList) 0) -}}
+  {{- /* Article only for actual blog posts. Supporting pages are WebPage entities. */ -}}
+  {{- if and (not $svcID) (eq .Section "blog") (eq .Kind "page") -}}
     {{ partial "schema/article.html" . -}}
+  {{- else if not $svcID -}}
+    {{ partial "schema/webpage.html" . -}}
   {{- end -}}
 
   {{- /* BreadcrumbList for all non-homepage pages */ -}}
@@ -107,4 +80,15 @@
   {{- with .faq -}}
     {{ partial "schema/faq.html" $ -}}
   {{- end -}}
+{{- end -}}
+
+{{- /* Emit the canonical Organization once on every page so @id references
+   resolve within the page as well as across the site graph. */ -}}
+{{- if not (.Scratch.Get "schema_org_emitted") -}}
+  {{- .Scratch.Set "schema_org_emitted" true -}}
+  {{ partial "schema/organization.html" . -}}
+{{- end -}}
+{{- if not (.Scratch.Get "schema_website_emitted") -}}
+  {{- .Scratch.Set "schema_website_emitted" true -}}
+  {{ partial "schema/website.html" . -}}
 {{- end -}}

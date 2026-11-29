@@ -3,31 +3,34 @@
    exposed as the {{< rfq_form >}} shortcode. Design/CSS preserved.
    The customer `email` field is used by Formspree as the reply-to address. */ -}}
 {{- $endpoint := .Site.Params.rfq.endpoint -}}
+{{- $nextURL := "thank-you/" | relLangURL | absURL -}}
 <section class="section section-rfq" id="rfq">
   <div class="container">
     <h2 class="section-title">{{ i18n "rfqTitle" }}</h2>
     <p class="section-description">{{ i18n "rfqDescription" }}</p>
     <form class="rfq-form" method="POST" action="{{ $endpoint }}" enctype="multipart/form-data">
       <input type="hidden" name="_subject" value="New TechCarbonWorks RFQ Request">
-      <input type="hidden" name="_next" value="{{ "thank-you/" | absURL }}">
+      <input type="hidden" name="_next" value="{{ $nextURL }}">
+      <input type="hidden" name="_language" value="{{ .Site.Language.Lang }}">
+      <input type="hidden" name="source_page" value="{{ .RelPermalink }}">
       <div class="form-row">
         <div class="form-group">
           <label for="rfq-name">{{ i18n "nameLabel" }}</label>
-          <input type="text" id="rfq-name" name="name" required placeholder="{{ i18n "namePlaceholder" }}">
+          <input type="text" id="rfq-name" name="name" autocomplete="name" required placeholder="{{ i18n "namePlaceholder" }}">
         </div>
         <div class="form-group">
           <label for="rfq-company">{{ i18n "companyLabel" }}</label>
-          <input type="text" id="rfq-company" name="company" placeholder="{{ i18n "companyPlaceholder" }}">
+          <input type="text" id="rfq-company" name="company" autocomplete="organization" required placeholder="{{ i18n "companyPlaceholder" }}">
         </div>
       </div>
       <div class="form-row">
         <div class="form-group">
           <label for="rfq-email">{{ i18n "emailLabel" }}</label>
-          <input type="email" id="rfq-email" name="email" required placeholder="{{ i18n "emailPlaceholder" }}">
+          <input type="email" id="rfq-email" name="email" autocomplete="email" required placeholder="{{ i18n "emailPlaceholder" }}">
         </div>
         <div class="form-group">
           <label for="rfq-phone">{{ i18n "phoneLabel" }}</label>
-          <input type="tel" id="rfq-phone" name="phone" placeholder="{{ i18n "phonePlaceholder" }}">
+          <input type="tel" id="rfq-phone" name="phone" autocomplete="tel" placeholder="{{ i18n "phonePlaceholder" }}">
         </div>
       </div>
       <div class="form-group">
@@ -36,7 +39,7 @@
       </div>
       <div class="form-group">
         <label for="rfq-quantity">{{ i18n "quantityLabel" }}</label>
-        <input type="number" id="rfq-quantity" name="quantity" placeholder="{{ i18n "quantityPlaceholder" }}">
+        <input type="number" id="rfq-quantity" name="quantity" min="1" step="1" inputmode="numeric" placeholder="{{ i18n "quantityPlaceholder" }}">
       </div>
       <div class="form-group">
         <label for="rfq-project">{{ i18n "projectDetailsLabel" }}</label>

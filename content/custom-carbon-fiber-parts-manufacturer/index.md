@@ -4,7 +4,7 @@ layout: "landing"
 translationKey: "custom-carbon-fiber-parts-manufacturer"
 hero_image: "/images/custom-carbon-fiber-duct-metal-flanges.webp"
 image_alt: "Custom moulded carbon fiber duct with bonded aluminium mounting flanges"
-description: "TechCarbonWorks is a custom carbon fiber parts manufacturer in Huizhou since 2013, building prepreg and CNC-machined parts for the US, Europe and Australia with ISO 9001 quality and full traceability."
+description: "Custom carbon fiber parts manufacturer in Huizhou since 2013: prepreg molding, CNC machining, ISO 9001 quality and full material traceability."
 sections:
   - hero
   - capabilities
@@ -192,4 +192,4 @@ Our custom carbon fiber parts manufacturer work connects with deeper capability 
 
 If you are selecting a custom carbon fiber parts manufacturer for an upcoming program, we welcome the conversation. Send your drawings, target volumes and performance requirements, and we will return a transparent quotation with a realistic lead-time schedule and a first-article plan.
 
-Contact our engineering team directly at **hank@techcarbonworks.com**. You can also visit our main site at [TechCarbonWorks](https://techcarbonworks.com/) or our dedicated [custom carbon fiber parts manufacturer](https://techcarbonworks.com/custom-carbon-fiber-parts-manufacturer/) page. Since 2013 we have helped teams in the US, Europe and Australia turn carbon fiber concepts into reliable, lightweight production parts — and we look forward to building yours. For practical engineering insight, our [carbon fiber manufacturing blog](https://techcarbonworks.com/carbon-fiber-manufacturing-blog/) publishes guidance on design, materials and process selection.
+Contact our engineering team directly at **hank@techcarbonworks.com**. You can also visit our main site at [TechCarbonWorks](https://techcarbonworks.com/) or our dedicated [custom carbon fiber parts manufacturer](https://techcarbonworks.com/custom-carbon-fiber-parts-manufacturer/) page. Since 2013 we have helped teams in the US, Europe and Australia turn carbon fiber concepts into reliable, lightweight production parts — and we look forward to building yours. For practical engineering insight, our [carbon fiber manufacturing blog](/blog/) publishes guidance on design, materials and process selection.

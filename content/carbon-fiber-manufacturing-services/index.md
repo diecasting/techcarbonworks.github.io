@@ -4,7 +4,7 @@ layout: "landing"
 translationKey: "carbon-fiber-manufacturing-services"
 hero_image: "/images/carbon-fiber-autoclave-curing-equipment.webp"
 image_alt: "Industrial autoclave used to cure carbon fiber prepreg laminates"
-description: "TechCarbonWorks provides carbon fiber manufacturing services including prepreg molding, autoclave curing, CNC machining and mold making for US, Europe and Australia since 2013 with ISO 9001."
+description: "Carbon fiber manufacturing services: prepreg molding, autoclave curing, CNC machining and mold making for OEM programs from prototype to production."
 sections:
   - hero
   - capabilities
@@ -214,4 +214,4 @@ Our carbon fiber manufacturing services connect closely with our other capabilit
 
 If you are scoping a program and want carbon fiber manufacturing services that are vertically integrated, transparent and export-ready, we are ready to help. Share your drawings, target volumes and performance targets, and we will return a clear quotation with a milestone schedule.
 
-Reach our engineering team directly at **hank@techcarbonworks.com**, or explore our main site at [TechCarbonWorks](https://techcarbonworks.com/) and our detailed [carbon fiber manufacturing services](https://techcarbonworks.com/carbon-fiber-manufacturing-services/) page. Since 2013 we have helped companies in the US, Europe and Australia turn carbon fiber designs into reliable production parts, and we look forward to supporting your next project. For deeper process insight, our [carbon fiber manufacturing blog](https://techcarbonworks.com/carbon-fiber-manufacturing-blog/) publishes practical engineering guidance.
+Reach our engineering team directly at **hank@techcarbonworks.com**, or explore our main site at [TechCarbonWorks](https://techcarbonworks.com/) and our detailed [carbon fiber manufacturing services](https://techcarbonworks.com/carbon-fiber-manufacturing-services/) page. Since 2013 we have helped companies in the US, Europe and Australia turn carbon fiber designs into reliable production parts, and we look forward to supporting your next project. For deeper process insight, our [carbon fiber manufacturing blog](/blog/) publishes practical engineering guidance.

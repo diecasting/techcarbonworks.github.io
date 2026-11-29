@@ -1,8 +1,10 @@
 ---
-title: "Prepreg vs Wet Layup: Choosing the Right Carbon Fiber Process"
+title: "Prepreg vs Wet Layup: Which Process Fits?"
 date: 2026-07-21
 draft: false
 description: "Compare prepreg and wet layup carbon fiber processes on fiber volume, voids, cure method, tooling cost and cosmetic quality with a decision matrix."
+aliases:
+  - /how-to-choose-carbon-fiber-prepreg-for-your-project/
 tags: ["carbon fiber manufacturing", "composite process", "production methods"]
 categories: ["Resources"]
 layout: "single"
@@ -61,7 +63,7 @@ If the part is structural, must be consistent across a production run, or is cos
 
 ## Process and finishing interplay
 
-The process choice also affects downstream steps. Prepreg parts typically need less filler and sanding before clear coat, reducing labor. Wet layup parts may need more surface correction, which erodes the apparent cost saving. When you evaluate bids, ask each supplier for the target fiber volume and void content, not just the price, because those numbers predict long-term field performance. You can read more about our capabilities on the [carbon fiber manufacturing blog](https://techcarbonworks.com/carbon-fiber-manufacturing-blog/) maintained on our main site.
+The process choice also affects downstream steps. Prepreg parts typically need less filler and sanding before clear coat, reducing labor. Wet layup parts may need more surface correction, which erodes the apparent cost saving. When you evaluate bids, ask each supplier for the target fiber volume and void content, not just the price, because those numbers predict long-term field performance. You can read more about our capabilities on the [carbon fiber manufacturing blog](/blog/) maintained on our main site.
 
 ## Related reading
 

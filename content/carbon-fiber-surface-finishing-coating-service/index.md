@@ -4,7 +4,7 @@ layout: "landing"
 translationKey: "carbon-fiber-surface-finishing-coating-service"
 hero_image: "/images/carbon-fiber-coating-spray-booth.webp"
 image_alt: "Spray coating a carbon fiber frame inside a water-curtain spray booth"
-description: "Carbon fiber surface finishing and coating services for custom parts, prototypes, and production components. Discuss finish, appearance, protection, and application requirements with TechCarbonWorks."
+description: "Carbon fiber surface finishing and coating for custom parts and production components, including clear coat, matte, satin, painted and protective finishes."
 sections:
   - hero
   - capabilities

@@ -1,5 +1,7 @@
 ---
 title: "Thank You"
+description: "Thank you for contacting TechCarbonWorks about a custom carbon fiber parts project."
+translationKey: "thank-you"
 robots: "noindex"
 ---
 

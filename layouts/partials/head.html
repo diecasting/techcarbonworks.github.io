@@ -1,11 +1,30 @@
 {{- /* head.html — Document head with SEO meta and GEO Schema rendering */ -}}
+{{- $description := .Description | default site.Params.description -}}
+{{- $robots := "index, follow, max-image-preview:large, max-snippet:-1" -}}
+{{- if or (eq .Kind "taxonomy") (eq .Kind "term") -}}
+  {{- $robots = "noindex, follow" -}}
+{{- end -}}
+{{- if in (slice "home" "section" "taxonomy" "term") .Kind -}}
+  {{- with .Paginator -}}
+    {{- if gt .PageNumber 1 -}}
+      {{- $robots = "noindex, follow" -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with .Params.robots -}}
+  {{- if reflect.IsSlice . -}}
+    {{- $robots = delimit . ", " -}}
+  {{- else -}}
+    {{- $robots = . -}}
+  {{- end -}}
+{{- end -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}</title>
-{{ with .Description }}<meta name="description" content="{{ . }}">{{ else }}<meta name="description" content="{{ .Site.Params.description }}">{{ end }}
+<meta name="description" content="{{ $description }}">
 {{ with .Keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
 <meta name="author" content="{{ .Site.Params.Author.name }}">
-{{ with .Params.robots }}<meta name="robots" content="{{ if reflect.IsSlice . }}{{ delimit . ", " }}{{ else }}{{ . }}{{ end }}">{{ end }}
+<meta name="robots" content="{{ $robots }}">
 
 <!-- Canonical (self-referencing, per-language) -->
 {{ partial "seo/canonical.html" . }}
@@ -15,11 +34,14 @@
 
 <!-- Open Graph -->
 <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+<meta property="og:description" content="{{ $description }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ .Site.Title }}">
-<meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
+<meta property="og:type" content="{{ if and (eq .Section "blog") (eq .Kind "page") }}article{{ else }}website{{ end }}">
 {{ with .Site.Language.Params.og_locale }}<meta property="og:locale" content="{{ . }}">{{ end }}
+{{- range .Translations }}
+{{ with .Site.Language.Params.og_locale }}<meta property="og:locale:alternate" content="{{ . }}">{{ end }}
+{{- end }}
 
 <!-- Open Graph / Twitter image (PHASE 4.6 / 4.7)
    OG image uses a dedicated social card (page.og_image → site default_og),
@@ -31,6 +53,8 @@
 {{- if (findRE "^https?://" .) }}{{ $ogImgURL = . }}{{ else }}{{ $ogImgURL = (. | absURL) }}{{ end -}}
 <meta property="og:image" content="{{ $ogImgURL }}">
 <meta name="twitter:image" content="{{ $ogImgURL }}">
+<meta property="og:image:alt" content="{{ $.Params.image_alt | default site.Params.images.default_alt }}">
+<meta name="twitter:image:alt" content="{{ $.Params.image_alt | default site.Params.images.default_alt }}">
 {{- if eq . site.Params.images.default_og -}}
 <meta property="og:image:width" content="{{ site.Params.images.default_og_width | default 1200 }}">
 <meta property="og:image:height" content="{{ site.Params.images.default_og_height | default 630 }}">
@@ -41,7 +65,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-{{ with .Description }}<meta name="twitter:description" content="{{ . }}">{{ end }}
+<meta name="twitter:description" content="{{ $description }}">
 
 <!-- RSS -->
 {{ with .OutputFormats.Get "RSS" }}<link href="{{ .RelPermalink }}" rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }}">{{ end }}

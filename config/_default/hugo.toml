@@ -22,7 +22,8 @@ enableGitInfo = true
 enableMissingTranslationPlaceholders = false
 
 # Pagination
-paginate = 12
+[pagination]
+  pagerSize = 100
 
 # Permalinks — clean URLs for SEO
 [permalinks]

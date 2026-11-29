@@ -106,11 +106,7 @@ img { max-width: 100%; height: auto; display: block; }
   background: #f5efe4;
 }
 @media (max-width: 768px) {
-  .language-switcher .lang-current { font-size: 0; }
-  .language-switcher .lang-current::before {
-    content: "Language";
-    font-size: 0.8rem;
-  }
+  .language-switcher .lang-current { font-size: 0.75rem; }
 }
 
 /* --- Main Content --- */
@@ -292,10 +288,16 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* --- Responsive --- */
 @media (max-width: 768px) {
+  .nav-container { gap: 8px; }
+  .nav-logo { min-width: 0; font-size: 1.15rem; gap: 6px; letter-spacing: -0.3px; white-space: nowrap; }
+  .nav-logo::before { width: 11px; height: 19px; }
+  .nav-toggle { margin-left: auto; }
   .nav-toggle { display: flex; }
+  .language-switcher { flex: 0 0 auto; margin-left: 0; }
   .nav-menu { display: none; position: absolute; top: 68px; left: 0; right: 0; background: #fff; flex-direction: column; padding: 16px 20px; border-bottom: 1px solid var(--line); gap: 14px; box-shadow: var(--shadow); }
   .nav-open .nav-menu { display: flex; }
   .nav-submenu { position: static; box-shadow: none; border: none; padding: 6px 0 0 12px; min-width: 0; }
+  .capabilities-grid, .spec-grid, .materials-grid, .industries-grid, .certs-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-title { font-size: 2rem; }
   .hero-description { font-size: 1.05rem; }
   .hero-cta { flex-direction: column; }
@@ -303,4 +305,24 @@ img { max-width: 100%; height: auto; display: block; }
   .process-flow { flex-direction: column; }
   .process-arrow { transform: rotate(90deg); }
   .section { padding: 52px 0; }
+}
+/* Wide technical tables scroll within their content column so long comparison
+   tables never create page-level horizontal overflow on mobile. */
+.main-content table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+@media (max-width: 480px) {
+  .hero-title { font-size: 1.65rem; line-height: 1.15; }
 }
