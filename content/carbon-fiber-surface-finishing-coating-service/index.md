@@ -1,5 +1,5 @@
 ---
-title: "Carbon Fiber Surface Finishing & Coating Services"
+title: "Carbon Fiber Finishing & Coating Services"
 layout: "landing"
 translationKey: "carbon-fiber-surface-finishing-coating-service"
 hero_image: "/images/carbon-fiber-coating-spray-booth.webp"

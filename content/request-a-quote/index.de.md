@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "Angebot für kundenspezifische Carbonfaserteile anfordern"
+title: "Angebot für Carbonfaserteile anfordern"
 layout: "landing"
 translationKey: "request-a-quote"
 hero_image: "/images/carbon-fiber-manufacturing-facility-exterior.webp"
 image_alt: "Außenansicht des TechCarbonWorks Carbonfaser-Fertigungswerks in Huizhou, China"
-description: "So bereiten Sie eine RFQ für kundenspezifische Carbonfaserteile vor — Zeichnungen, Materialien, Toleranzen, Stückzahlen, Oberfläche, Prüfung und Lieferzeit — und senden sie über unser Angebotsformular."
+description: "Bereiten Sie Ihre Carbonfaser-RFQ vor: Zeichnungen, Material, Toleranzen, Menge, Oberfläche, Prüfung und Lieferzeit in einem Formular."
 sections:
   - hero
   - rfq

@@ -8,7 +8,7 @@ layout: "landing"
 translationKey: "uav-carbon-fiber-components-manufacturer"
 hero_image: "/images/carbon-fiber-uav-tube-component.webp"
 image_alt: "Carbonfaser-Rohr mit integriertem angespritztem Befestigungsfuß für UAV-Armstrukturen"
-description: "TechCarbonWorks ist ein UAV-Carbonfaser-Komponenten-Hersteller, der Luftfahrzeugzellen, Arme, Motorhalterungen und Nutzlastplatten mit flugoptimierten Carbon-Laminaten fertigt."
+description: "Kundenspezifische Carbonfaser-Komponenten für UAV-Rahmen, Arme, Ausleger, Motorhalterungen und Nutzlaststrukturen."
 sections:
   - hero
   - capabilities

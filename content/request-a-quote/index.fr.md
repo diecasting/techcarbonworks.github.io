@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "Demander un devis pour des pièces en fibre de carbone sur mesure"
+title: "Devis pour Pièces en Fibre de Carbone"
 layout: "landing"
 translationKey: "request-a-quote"
 hero_image: "/images/carbon-fiber-manufacturing-facility-exterior.webp"
 image_alt: "Vue extérieure de l'usine de fabrication de fibres de carbone TechCarbonWorks à Huizhou, en Chine"
-description: "Comment préparer une RFQ pour des pièces en fibre de carbone sur mesure — plans, matériaux, tolérances, quantités, finition, inspection et délai — et l'envoyer via notre formulaire."
+description: "Préparez votre RFQ en fibre de carbone : plans, matériaux, tolérances, quantités, finition, inspection et délai dans un seul formulaire."
 sections:
   - hero
   - rfq

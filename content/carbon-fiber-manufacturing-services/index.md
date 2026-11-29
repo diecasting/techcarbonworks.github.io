@@ -1,5 +1,5 @@
 ---
-title: "Carbon Fiber Manufacturing Services"
+title: "Carbon Fiber Manufacturing & Autoclave Services"
 layout: "landing"
 translationKey: "carbon-fiber-manufacturing-services"
 hero_image: "/images/carbon-fiber-autoclave-curing-equipment.webp"

@@ -55,7 +55,7 @@ Start with exposure. Outdoor and sunlight-exposed parts need UV-stable coating r
 
 ## Process interaction
 
-Finish quality begins at molding, not at paint. As covered in our [prepreg vs wet layup guide](/blog/prepreg-vs-wet-layup/), prepreg yields a cleaner substrate that needs less correction, lowering finishing cost. Understanding [how parts are made](/blog/how-carbon-fiber-parts-are-made/) clarifies why surface prep follows cure and trim. For deeper background, our main [WordPress site](https://techcarbonworks.com/) documents finishing standards we apply across programs.
+Finish quality begins at molding, not at paint. As covered in our [prepreg vs wet layup guide](/blog/prepreg-vs-wet-layup/), prepreg yields a cleaner substrate that needs less correction, lowering finishing cost. Understanding [how parts are made](/blog/how-carbon-fiber-parts-are-made/) clarifies why surface prep follows cure and trim. To discuss a specific cosmetic or protective finish, use the [surface finishing service page](/carbon-fiber-surface-finishing-coating-service/).
 
 A finish is a contract between you and the end user about durability and appearance. Specify it explicitly and you avoid surprises on delivery.
 

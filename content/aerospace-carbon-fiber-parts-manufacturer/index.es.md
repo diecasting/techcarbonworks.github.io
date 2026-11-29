@@ -3,10 +3,10 @@ robots:
   - index
   - follow
 
-title: "Fabricante de Piezas de Fibra de Carbono para Aeroespacial"
+title: "Piezas Aeroespaciales de Fibra de Carbono"
 layout: "landing"
 translationKey: "aerospace-carbon-fiber-parts-manufacturer"
-description: "TechCarbonWorks es un Fabricante de Piezas de Fibra de Carbono para Aeroespacial que construye piezas estructurales curadas en autoclave, paneles y piezas espaciales con trazabilidad y CMM."
+description: "Piezas estructurales, paneles y componentes aeroespaciales de fibra de carbono curados en autoclave, con trazabilidad y verificación CMM."
 sections:
   - hero
   - capabilities

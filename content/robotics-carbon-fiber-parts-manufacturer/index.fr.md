@@ -3,10 +3,10 @@ robots:
   - index
   - follow
 
-title: "Fabricant de pièces en fibre de carbone pour robotique"
+title: "Composants Carbone pour Robotique"
 layout: "landing"
 translationKey: "robotics-carbon-fiber-parts-manufacturer"
-description: "TechCarbonWorks est un fabricant de pièces en fibre de carbone pour robotique construisant des bras robotisés, des poutres de portique et des cadres d'effecteur avec faible masse, inserts collés et tolérance."
+description: "Composants en fibre de carbone pour bras robotisés, poignets, effecteurs et poutres de portique, avec revue technique du projet."
 sections:
   - hero
   - capabilities

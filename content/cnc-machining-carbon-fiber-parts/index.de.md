@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "CNC Machining Carbon Fiber Parts"
+title: "CNC-Bearbeitung von Carbonfaserteilen"
 layout: "landing"
 translationKey: "cnc-machining-carbon-fiber-parts"
 hero_image: "/images/cnc-carbon-fiber-cutting-machine.webp"
 image_alt: "CNC-Flachbett-Schneidemaschine beim Zuschnitt von Carbonfaser-Prepreg"
-description: "CNC machining carbon fiber parts with 3-axis and 5-axis mills, ±0.05-0.1mm tolerances, delamination-free edges, and CMM inspection. ISO 9001 since 2013."
+description: "CNC-Bearbeitung von Carbonfaserteilen auf 3- und 5-Achs-Anlagen, mit sauberen Kanten, definierten Toleranzen und CMM-Prüfung."
 sections:
   - hero
   - capabilities

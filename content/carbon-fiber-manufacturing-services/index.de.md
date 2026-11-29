@@ -8,7 +8,7 @@ layout: "landing"
 translationKey: "carbon-fiber-manufacturing-services"
 hero_image: "/images/carbon-fiber-autoclave-curing-equipment.webp"
 image_alt: "Industrieller Autoklav zur Aushärtung von Carbonfaser-Prepreg-Laminaten"
-description: "TechCarbonWorks bietet Carbonfaser-Fertigungsdienstleistungen umfassend Prepreg-Formen, Autoklaven-Aushärtung, CNC-Bearbeitung und Formenbau für die USA, Europa und Australien seit 2013 mit ISO 9001."
+description: "Carbonfaser-Fertigung mit Prepreg-Formung, Autoklavenhärtung, CNC-Bearbeitung und Formenbau für OEM-Programme vom Prototyp bis zur Serie."
 sections:
   - hero
   - capabilities

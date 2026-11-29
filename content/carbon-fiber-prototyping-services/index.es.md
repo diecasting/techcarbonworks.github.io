@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "Carbon Fiber Prototyping Services"
+title: "Prototipado de Fibra de Carbono"
 layout: "landing"
 translationKey: "carbon-fiber-prototyping-services"
 hero_image: "/images/carbon-fiber-prototype-handling-inspection.webp"
 image_alt: "Técnico inspeccionando un tubo prototipo de fibra de carbono antes del montaje"
-description: "Carbon fiber prototyping services with rapid tooling, wet layup and prepreg routes, DFM feedback, and 1-3 week lead times bridging prototype to production."
+description: "Prototipado de fibra de carbono con utillaje rápido, laminado húmedo o prepreg, revisión DFM y transición del prototipo a producción."
 sections:
   - hero
   - capabilities

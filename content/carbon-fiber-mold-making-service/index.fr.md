@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "Carbon Fiber Mold Making Service"
+title: "Fabrication de Moules en Fibre de Carbone"
 layout: "landing"
 translationKey: "carbon-fiber-mold-making-service"
 hero_image: "/images/carbon-fiber-mold-tooling-multi-cavity.webp"
 image_alt: "Moules aluminium multi-empreintes usinés en interne pour la production de tubes en fibre de carbone"
-description: "Carbon fiber mold making service with CNC plug machining, composite, aluminum and steel molds, class-A polish, and vacuum integrity testing. ISO 9001 since 2013."
+description: "Fabrication de moules en fibre de carbone : modèles usinés CNC, outillage composite, aluminium ou acier, polissage et contrôle d'étanchéité."
 sections:
   - hero
   - capabilities

@@ -7,7 +7,7 @@ title: "Fabricante de piezas de fibra de carbono a medida"
 layout: "landing"
 translationKey: "home"
 hero_image: "/images/hero-carbon-fiber-manufacturing.webp"
-description: "TechCarbonWorks es un fabricante de piezas de fibra de carbono a medida fundado en 2013 en Huizhou, China, que sirve a Estados Unidos, Europa y Australia con moldeo de prepreg e mecanizado CNC certificados por ISO 9001."
+description: "Piezas de fibra de carbono a medida en Huizhou desde 2013: moldeo de prepreg, mecanizado CNC y calidad ISO 9001 para clientes globales."
 sections:
   - hero
   - capabilities

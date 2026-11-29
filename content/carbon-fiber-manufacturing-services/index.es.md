@@ -8,7 +8,7 @@ layout: "landing"
 translationKey: "carbon-fiber-manufacturing-services"
 hero_image: "/images/carbon-fiber-autoclave-curing-equipment.webp"
 image_alt: "Autoclave industrial utilizado para curar laminados de fibra de carbono preimpregnada"
-description: "TechCarbonWorks ofrece servicios de fabricación de fibra de carbono que incluyen moldeo por preimpregnado, curado en autoclave, mecanizado CNC y fabricación de moldes para EE. UU., Europa y Australia desde 2013, con ISO 9001."
+description: "Servicios de fabricación de fibra de carbono: moldeo de prepreg, curado en autoclave, mecanizado CNC y moldes para programas OEM."
 sections:
   - hero
   - capabilities

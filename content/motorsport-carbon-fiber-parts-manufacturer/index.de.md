@@ -8,7 +8,7 @@ layout: "landing"
 translationKey: "motorsport-carbon-fiber-parts-manufacturer"
 hero_image: "/images/carbon-fiber-racing-steering-wheel.webp"
 image_alt: "Carbonfaser-Rennlenkrad für den Motorsport"
-description: "TechCarbonWorks ist ein Motorsport Carbonfaserteile-Hersteller, der Aero-Pakete, Paneele und Carbon-Kevlar-Stoßzonen mit Schnellfertigung und Mattoberfläche produziert."
+description: "Carbonfaser-Aerodynamik, Karosserieteile und Carbon-Kevlar-Impactzonen für Motorsportprogramme mit schneller Fertigung und Oberflächenkontrolle."
 sections:
   - hero
   - capabilities

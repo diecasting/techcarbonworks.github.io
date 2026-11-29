@@ -1,8 +1,8 @@
 ---
-title: "Robotics Carbon Fiber Parts Manufacturer"
+title: "Carbon Fiber Robotics Components & Robot Arms"
 layout: "landing"
 translationKey: "robotics-carbon-fiber-parts-manufacturer"
-description: "TechCarbonWorks is a Robotics Carbon Fiber Parts Manufacturer building robot arms, gantry beams and effector frames with low mass, bonded inserts and tolerance."
+description: "Custom carbon fiber robotics components for robot arms, wrist structures, end-effector frames and gantry beams. Engineering support and RFQ review."
 sections:
   - hero
   - capabilities
@@ -31,6 +31,11 @@ schema:
 ## Robotics Carbon Fiber Parts Manufacturer
 
 TechCarbonWorks is a dedicated **Robotics Carbon Fiber Parts Manufacturer** serving automation integrators, robot original equipment manufacturers, and research labs in the United States, Europe, and Australia. Since our founding in Huizhou, China in 2013, we have helped machine builders solve the problem that defines modern robotics: the moving mass of a robot is the enemy of speed and precision. Every kilogram a designer removes from an arm link lets the same motor move faster, settle sooner, and repeat more accurately. Carbon fiber is the most effective way to strip that mass without surrendering the stiffness the task demands. This page explains the robot structures we build, why lower moving mass shortens cycle times, and how we control stiffness, damping, and tolerance.
+
+For a component-level brief covering arm links, wrist structures, end-effector
+frames and bearing or actuator interfaces, use the
+[carbon fiber robotic arm components guide](/carbon-fiber-robotic-arm-components/).
+It includes an RFQ checklist and a prototype-to-production sequence.
 
 ## Robot Arms and Links
 
@@ -101,3 +106,6 @@ The FAQ schema above addresses robot part types, cycle-time benefits, stiffness 
 ## Start a Robotics Component Program
 
 If you are designing a new manipulator or resourcing an existing one, talk to our engineering desk. As a Robotics Carbon Fiber Parts Manufacturer founded in 2013, we help machine builders cut moving mass, tighten repeatability, and control tolerances across production. Reach us at **hank@techcarbonworks.com** with your drawings, target masses, or a prototype request, and we will propose a laminate and lead time. You can also explore our main [TechCarbonWorks site](https://techcarbonworks.com/) and our [carbon fiber manufacturing blog](/blog/) for deeper reading on composite robot structure design.
+
+For articulated systems, start with the dedicated
+[robotic arm component guide](/carbon-fiber-robotic-arm-components/).

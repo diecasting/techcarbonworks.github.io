@@ -1,5 +1,5 @@
 ---
-title: "Custom Carbon Fiber Parts Manufacturer"
+title: "Custom Carbon Fiber Parts Manufacturer & OEM"
 layout: "landing"
 translationKey: "custom-carbon-fiber-parts-manufacturer"
 hero_image: "/images/custom-carbon-fiber-duct-metal-flanges.webp"

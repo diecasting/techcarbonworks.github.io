@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "Solicitar cotización para piezas de fibra de carbono a medida"
+title: "Solicitar Cotización de Piezas de Carbono"
 layout: "landing"
 translationKey: "request-a-quote"
 hero_image: "/images/carbon-fiber-manufacturing-facility-exterior.webp"
 image_alt: "Exterior de la planta de fabricación de fibra de carbono de TechCarbonWorks en Huizhou, China"
-description: "Cómo preparar una RFQ para piezas de fibra de carbono a medida — planos, materiales, tolerancias, cantidades, acabado, inspección y plazo de entrega — y enviarla por nuestro formulario de cotización."
+description: "Prepare su RFQ de fibra de carbono: planos, material, tolerancias, cantidad, acabado, inspección y plazo en un solo formulario."
 sections:
   - hero
   - rfq

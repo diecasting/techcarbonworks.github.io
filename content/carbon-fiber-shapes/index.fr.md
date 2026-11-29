@@ -4,7 +4,7 @@ layout: "landing"
 translationKey: "carbon-fiber-shapes"
 hero_image: "/images/carbon-fiber-shapes-hub-hero.webp"
 image_alt: "Tubes, plaques et profils sur mesure en fibre de carbone usinés, formes typiques"
-description: "TechCarbonWorks fabrique des formes et profils en fibre de carbone sur mesure — tubes, plaques, tôles et sections spécifiques — selon le plan, avec moulage, trimage CNC, cuisson en autoclave et inspection complète pour les clients des États-Unis, d'Europe et d'Australie."
+description: "Formes et profils en fibre de carbone sur mesure : tubes, plaques, tôles et sections spéciales avec moulage, usinage CNC et inspection."
 sections:
   - hero
   - capabilities

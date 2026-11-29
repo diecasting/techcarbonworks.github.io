@@ -8,7 +8,7 @@ layout: "landing"
 translationKey: "carbon-fiber-manufacturing-services"
 hero_image: "/images/carbon-fiber-autoclave-curing-equipment.webp"
 image_alt: "Autoclave industriel utilisé pour la cuisson des stratifiés préimprégnés en fibre de carbone"
-description: "TechCarbonWorks propose des services de fabrication en fibre de carbone incluant le moulage par préimprégné, la polymérisation en autoclave, l'usinage CNC et la fabrication de moules pour les États-Unis, l'Europe et l'Australie depuis 2013 avec la norme ISO 9001."
+description: "Services de fabrication en fibre de carbone : moulage préimprégné, cuisson en autoclave, usinage CNC et moules pour programmes OEM."
 sections:
   - hero
   - capabilities

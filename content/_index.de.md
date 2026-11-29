@@ -7,7 +7,7 @@ title: "Maßgefertigte Carbonfaser-Bauteile vom Hersteller"
 layout: "landing"
 translationKey: "home"
 hero_image: "/images/hero-carbon-fiber-manufacturing.webp"
-description: "TechCarbonWorks ist ein seit 2013 in Huizhou, China, ansässiger Hersteller von maßgefertigten Carbonfaser-Bauteilen, der die USA, Europa und Australien mit ISO 9001-zertifizierter Prepreg-Formung und CNC-Bearbeitung beliefert."
+description: "Maßgefertigte Carbonfaserteile aus Huizhou seit 2013: Prepreg-Formung, CNC-Bearbeitung und ISO-9001-Qualität für Kunden weltweit."
 sections:
   - hero
   - capabilities

@@ -8,7 +8,7 @@ layout: "landing"
 translationKey: "custom-carbon-fiber-parts-manufacturer"
 hero_image: "/images/custom-carbon-fiber-duct-metal-flanges.webp"
 image_alt: "Conducto de fibra de carbono moldeado a medida con bridas de aluminio adheridas"
-description: "TechCarbonWorks es un fabricante de piezas de fibra de carbono a medida en Huizhou desde 2013, que construye piezas de preimpregnado y mecanizadas con CNC para EE. UU., Europa y Australia con calidad ISO 9001 y trazabilidad completa."
+description: "Piezas de fibra de carbono a medida desde 2013: moldeo de prepreg, mecanizado CNC, calidad ISO 9001 y trazabilidad completa."
 sections:
   - hero
   - capabilities

@@ -111,11 +111,11 @@ All prepreg is stored in a -18C cold room and tracked by lot so we can provide f
 
 As a custom carbon fiber parts manufacturer with worldwide reach, we support a broad cross-section of industries:
 
-- **UAV and drone systems** — airframes, arms, payload mounts and landing gear where weight savings extend flight time.
+- **UAV and drone systems** — airframes, arms, payload mounts and landing gear where weight savings extend flight time; see the [carbon fiber UAV frame and structural guide](/carbon-fiber-uav-frames-and-structures/).
 - **Aerospace** — secondary structures, brackets, fairings and interior panels built to aerospace laminate schedules.
 - **Motorsport** — aero devices, intake ducts and structural panels where stiffness and weight dominate lap times.
 - **Medical** — imaging equipment frames and ergonomic housings requiring dimensional stability.
-- **Industrial robotics** — lightweight arms and end-effectors that improve payload and cycle speed.
+- **Industrial robotics** — lightweight arms and end-effectors that improve payload and cycle speed; see the [carbon fiber robotic arm component guide](/carbon-fiber-robotic-arm-components/).
 - **Consumer and sporting goods** — premium shells, frames and accessories where appearance matters.
 
 Each industry carries its own compliance and documentation expectations, and our quality system is built to satisfy them. We regularly support customers who must demonstrate material origin, process control and full inspection evidence for regulated programs.

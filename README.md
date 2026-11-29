@@ -29,3 +29,7 @@ The GitHub Actions workflow runs these checks before deployment.
 The baseline audit, content map, growth strategy, RFQ plan, implementation
 backlog and Phase 2 roadmap are in
 [`docs/seo-growth/`](docs/seo-growth/README.md).
+
+Phase 2A commercial search execution, cannibalization, competitor, backlink and
+verification evidence is indexed in
+[`docs/seo-growth/phase-2a/`](docs/seo-growth/phase-2a/README.md).
