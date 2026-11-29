@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "Fabricant de pièces en fibre de carbone pour sport automobile"
+title: "Pièces Carbone pour Sport Automobile"
 layout: "landing"
 translationKey: "motorsport-carbon-fiber-parts-manufacturer"
 hero_image: "/images/carbon-fiber-racing-steering-wheel.webp"
 image_alt: "Volant de course en fibre de carbone fabriqué pour le sport automobile"
-description: "TechCarbonWorks est un fabricant de pièces en fibre de carbone pour sport automobile produisant des packages aéro, des panneaux et des zones d'impact carbone-kevlar avec délai rapide et finition mate."
+description: "Aérodynamique, carrosserie et zones d'impact carbone-kevlar pour le sport automobile, avec fabrication rapide et finition maîtrisée."
 sections:
   - hero
   - capabilities

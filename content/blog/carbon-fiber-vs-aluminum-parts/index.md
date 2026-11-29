@@ -61,7 +61,7 @@ Start by asking whether weight reduction actually creates value in your product.
 
 ## Where to go deeper
 
-If you are weighing processes after picking the material, our guide on [prepreg versus wet layup](/blog/prepreg-vs-wet-layup/) explains how manufacturing method changes the cost and quality equation further. For program-level budgeting, see the [buyer's guide to carbon fiber part cost](/blog/carbon-fiber-part-cost-guide/). You can also review our main [WordPress site](https://techcarbonworks.com/) for case studies across motorsport, aerospace, and robotics.
+If you are weighing processes after picking the material, our guide on [prepreg versus wet layup](/blog/prepreg-vs-wet-layup/) explains how manufacturing method changes the cost and quality equation further. For program-level budgeting, see the [buyer's guide to carbon fiber part cost](/blog/carbon-fiber-part-cost-guide/). When the material route is ready for review, start with the [custom carbon fiber parts manufacturer](/custom-carbon-fiber-parts-manufacturer/) or submit the project through the [RFQ form](/request-a-quote/).
 
 Carbon fiber and aluminum are not enemies; they are complementary engineering tools. The best programs choose each where it earns its place, sometimes within the same assembly.
 

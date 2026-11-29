@@ -340,3 +340,25 @@ description = "Formes et profils en fibre de carbone sur mesure — tubes, plaqu
 [es.carbon-fiber-shapes]
 name = "Formas de fibra de carbono"
 description = "Formas y perfiles de fibra de carbono a medida — tubos, placas, chapas y secciones específicas — fabricados según plano con moldeo, mecanizado CNC, curado en autoclave e inspección completa."
+
+# --- Commercial application pages (PHASE 2A) ---
+
+[[services]]
+id = "carbon-fiber-robotic-arm-components"
+schema_type = "Service"
+url_path = "/carbon-fiber-robotic-arm-components/"
+sort_order = 12
+
+[en.carbon-fiber-robotic-arm-components]
+name = "Carbon Fiber Robotic Arm Components"
+description = "Custom carbon fiber robot arm links, wrist and end-effector structures, and gantry components engineered around moving mass, interfaces, machining and inspection requirements."
+
+[[services]]
+id = "carbon-fiber-uav-frames-and-structures"
+schema_type = "Service"
+url_path = "/carbon-fiber-uav-frames-and-structures/"
+sort_order = 13
+
+[en.carbon-fiber-uav-frames-and-structures]
+name = "Carbon Fiber UAV Frames and Structures"
+description = "Custom carbon fiber UAV frame plates, arms, booms, motor mounts, payload plates and structural components for drone programs from prototype through production."

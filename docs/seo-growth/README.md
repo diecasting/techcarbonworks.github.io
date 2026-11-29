@@ -50,6 +50,9 @@ Each cycle follows the same sequence:
 - `10-verification-evidence.md`
 - `11-phase-2-roadmap.md`
 
+Phase 2A execution evidence and commercial growth records are in
+`phase-2a/README.md`.
+
 ## Non-negotiable evidence rule
 
 Do not state that traffic, rankings, AI citations, backlinks or inquiries

@@ -1,0 +1,23 @@
+{{ define "main" }}
+<div class="solution-page">
+  {{ partial "sections/solution-hero.html" . }}
+
+  <div class="container solution-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ .Site.Home.RelPermalink }}">Home</a>
+    <span aria-hidden="true">/</span>
+    {{ with .Params.parent_url }}
+      <a href="{{ . }}">{{ $.Params.parent_title | default "Manufacturing" }}</a>
+      <span aria-hidden="true">/</span>
+    {{ end }}
+    <span aria-current="page">{{ .Title }}</span>
+  </div>
+
+  <article class="article solution-article">
+    <div class="article-content">
+      {{ .Content }}
+    </div>
+  </article>
+
+  {{ partial "sections/rfq.html" . }}
+</div>
+{{ end }}

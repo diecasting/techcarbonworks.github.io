@@ -1,5 +1,5 @@
 ---
-title: "CNC Machining Carbon Fiber Parts"
+title: "Carbon Fiber CNC Machining Services"
 layout: "landing"
 translationKey: "cnc-machining-carbon-fiber-parts"
 hero_image: "/images/cnc-carbon-fiber-cutting-machine.webp"
@@ -155,7 +155,19 @@ Tolerances tighter than plus or minus 0.05 mm on local features are possible wit
 
 Our machined carbon components go into UAV airframes and arms, aerospace brackets and fairings, motorsport uprights and panels, robotics links and end-effectors, and medical imaging supports. Each sector brings its own tolerance, traceability, and finish requirements, and our process documentation scales from a simple prototype report to full AS9100-style records.
 
-If you are evaluating suppliers, our main [CNC machining carbon fiber parts](https://techcarbonworks.com/cnc-machining-carbon-fiber-parts/) service page details capabilities and request steps, and our [carbon fiber manufacturing blog](/blog/) covers machining case studies. Explore our broader [carbon fiber manufacturing services](/carbon-fiber-manufacturing-services/) or meet our team on the [custom carbon fiber parts manufacturer](/custom-carbon-fiber-parts-manufacturer/) page. Related programs include [UAV carbon fiber components](/uav-carbon-fiber-components-manufacturer/), [aerospace carbon fiber parts](/aerospace-carbon-fiber-parts-manufacturer/), and [motorsport carbon fiber parts](/motorsport-carbon-fiber-parts-manufacturer/). You can also review the [carbon fiber prototyping services](/carbon-fiber-prototyping-services/) and [carbon fiber mold making service](/carbon-fiber-mold-making-service/) we offer.
+If you are evaluating suppliers, this CNC machining service page details the
+machining route and request steps. Explore our broader
+[carbon fiber manufacturing services](/carbon-fiber-manufacturing-services/) or
+meet our team on the
+[custom carbon fiber parts manufacturer](/custom-carbon-fiber-parts-manufacturer/)
+page. Related programs include [UAV carbon fiber components](/uav-carbon-fiber-components-manufacturer/)
+and the detailed [UAV frame and structure guide](/carbon-fiber-uav-frames-and-structures/),
+[aerospace carbon fiber parts](/aerospace-carbon-fiber-parts-manufacturer/),
+[motorsport carbon fiber parts](/motorsport-carbon-fiber-parts-manufacturer/), and
+[robotics components](/robotics-carbon-fiber-parts-manufacturer/). For robot
+links and interfaces, see the [carbon fiber robotic arm components guide](/carbon-fiber-robotic-arm-components/).
+You can also review the [carbon fiber prototyping services](/carbon-fiber-prototyping-services/)
+and [carbon fiber mold making service](/carbon-fiber-mold-making-service/) we offer.
 
 ## Why TechCarbonWorks
 

@@ -4,7 +4,7 @@ layout: "landing"
 translationKey: "carbon-fiber-shapes"
 hero_image: "/images/carbon-fiber-shapes-hub-hero.webp"
 image_alt: "Bearbeitete Carbonfaser-Rohre, Platten und kundenspezifische Profile als typische Carbonfaser-Formen"
-description: "TechCarbonWorks fertigt kundenspezifische Carbonfaser-Formen und -Profile — Rohre, Platten, Bleche und maßgeschneiderte Querschnitte — nach Zeichnung, mit Umformen, CNC-Besäumen, Autoklavenhärtung und vollständiger Prüfung für Kunden in den USA, Europa und Australien."
+description: "Kundenspezifische Carbonfaser-Formen und -Profile nach Zeichnung: Rohre, Platten, Bleche und Sonderquerschnitte mit CNC-Fertigung und Prüfung."
 sections:
   - hero
   - capabilities

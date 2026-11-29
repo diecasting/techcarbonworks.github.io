@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "CNC Machining Carbon Fiber Parts"
+title: "カーボンファイバーCNC加工"
 layout: "landing"
 translationKey: "cnc-machining-carbon-fiber-parts"
 hero_image: "/images/cnc-carbon-fiber-cutting-machine.webp"
 image_alt: "カーボンファイバープリプレグを裁断するCNCフラットベッド切断機"
-description: "CNC machining carbon fiber parts with 3-axis and 5-axis mills, ±0.05-0.1mm tolerances, delamination-free edges, and CMM inspection. ISO 9001 since 2013."
+description: "3軸・5軸設備によるカーボンファイバー部品のCNC加工。端面品質、公差管理、CMM検査を含む受託加工に対応します。"
 sections:
   - hero
   - capabilities

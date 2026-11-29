@@ -4,7 +4,7 @@ layout: "landing"
 translationKey: "carbon-fiber-shapes"
 hero_image: "/images/carbon-fiber-shapes-hub-hero.webp"
 image_alt: "Tubos, placas y perfiles personalizados de fibra de carbono mecanizados, formas típicas"
-description: "TechCarbonWorks fabrica formas y perfiles de fibra de carbono a medida — tubos, placas, chapas y secciones específicas — según plano, con moldeo, corte CNC, curado en autoclave e inspección completa para clientes de EE. UU., Europa y Australia."
+description: "Formas y perfiles de fibra de carbono a medida: tubos, placas, chapas y secciones especiales con moldeo, mecanizado CNC e inspección."
 sections:
   - hero
   - capabilities

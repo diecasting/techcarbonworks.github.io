@@ -14,7 +14,7 @@ When a project moves from prototype to production, one of the first manufacturin
 
 ## What prepreg actually is
 
-Prepreg is "pre-impregnated" carbon fiber where the resin and hardener are already mixed and partially cured, then applied to the fibers in a precisely controlled factory environment. The material arrives on a roll, refrigerated, with a defined tack and out-life. Because the resin content is metered at the supplier, the fiber volume fraction is consistent part to part. Prepreg is laid by hand or by automated tape laying onto a prepared mold, vacuum bagged, and cured under heat and pressure in an oven or autoclave. Our [carbon fiber autoclave curing process](/images/autoclave-carbon-fiber-manufacturing.webp) is central to achieving aerospace-grade laminates.
+Prepreg is "pre-impregnated" carbon fiber where the resin and hardener are already mixed and partially cured, then applied to the fibers in a precisely controlled factory environment. The material arrives on a roll, refrigerated, with a defined tack and out-life. Because the resin content is metered at the supplier, the fiber volume fraction is consistent part to part. Prepreg is laid by hand or by automated tape laying onto a prepared mold, vacuum bagged, and cured under heat and pressure in an oven or autoclave. Our [carbon fiber manufacturing services](/carbon-fiber-manufacturing-services/) cover autoclave curing as part of the production route.
 
 ![Carbon fiber prepreg curing in an autoclave](/images/carbon-fiber-autoclave-curing-equipment.webp "Autoclave cure cycle for prepreg laminates")
 
@@ -95,6 +95,9 @@ Wet layup exposes workers to more liquid resin and solvents, requiring ventilati
 
 The frequent mistake is choosing prepreg for a part that is purely cosmetic and low-volume, then absorbing tooling cost that wet layup would have avoided, or choosing wet layup for a structural part and discovering voids during qualification. Match the process to the consequence of failure and the expected quantity, not to a preference for the newest method. When in doubt, prototype in the cheaper process and reserve prepreg investment for the frozen, higher-volume production run.
 
-Need help picking the process for your next carbon fiber program? Email hank@techcarbonworks.com with your part geometry and volumes and we will recommend the lowest-risk, lowest-cost route to production.
+Need help picking the process for your next carbon fiber program? Use the
+[prototyping review](/carbon-fiber-prototyping-services/) to validate the
+design, or submit geometry and volume requirements through the
+[RFQ form](/request-a-quote/).
 
 {{< faq_accordion q1="Which process gives higher fiber volume fraction, prepreg or wet layup?" a1="Prepreg consistently achieves 58 to 65 percent fiber volume because resin is metered by the supplier and compaction pressure is high. Wet layup typically reaches 40 to 55 percent with more part-to-part variability because the operator controls resin by hand." q2="Can wet layup match prepreg quality if done carefully?" a2="It can approach prepreg for non-structural and cosmetic parts, but it rarely matches the sub-one-percent void content and consistency of autoclave-cured prepreg. Resin infusion improves wet layup quality but still trails prepreg on fiber volume and scatter." q3="Why is prepreg tooling more expensive than wet layup tooling?" a3="Prepreg cures under heat and pressure, so molds must be CNC-machined metal or high-temperature composite to hold tolerance and survive the cycle. Wet layup uses low temperature and pressure, allowing cheap fiberglass, wood, or printed molds." q4="Should we start with wet layup and switch to prepreg later?" a4="Yes, that is a common path. Wet layup is ideal for early, low-cost prototypes, then moving to prepreg once the design is frozen and volumes justify the higher mold investment delivers consistency and structural grade quality." >}}

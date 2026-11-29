@@ -132,6 +132,10 @@ img { max-width: 100%; height: auto; display: block; }
 .article-content img { border-radius: var(--radius); margin: 22px 0; box-shadow: var(--shadow); }
 .article-content blockquote { border-left: 4px solid var(--accent); padding: 8px 18px; margin: 20px 0; background: var(--bg-alt); color: var(--muted); font-style: italic; }
 
+.solution-breadcrumb { padding: 18px 20px 0; font-size: 0.875rem; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; }
+.solution-breadcrumb a { color: var(--carbon); }
+.solution-article { padding-top: 28px; }
+
 /* --- Landing Page Sections --- */
 .section { padding: 72px 0; }
 .section:nth-child(even) { background: var(--bg-alt); }

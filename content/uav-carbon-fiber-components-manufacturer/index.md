@@ -1,10 +1,10 @@
 ---
-title: "UAV Carbon Fiber Components Manufacturer"
+title: "Carbon Fiber UAV Components & Drone Structures"
 layout: "landing"
 translationKey: "uav-carbon-fiber-components-manufacturer"
 hero_image: "/images/carbon-fiber-uav-tube-component.webp"
 image_alt: "Carbon fiber tube with an integrally moulded mounting foot used in UAV arm structures"
-description: "TechCarbonWorks is a UAV Carbon Fiber Components Manufacturer building airframes, arms, motor mounts and payload plates with flight-optimized carbon layups."
+description: "Custom carbon fiber UAV components including airframe plates, arms, booms, motor mounts and payload structures. Review your drawing and project brief."
 sections:
   - hero
   - capabilities
@@ -33,6 +33,10 @@ schema:
 ## UAV Carbon Fiber Components Manufacturer
 
 TechCarbonWorks is a specialist **UAV Carbon Fiber Components Manufacturer** serving drone integrators, defense contractors, and survey equipment brands across the United States, Europe, and Australia. Since our founding in Huizhou, China in 2013, we have built a reputation for delivering flight-ready composite structures that resolve the single hardest problem in unmanned aviation: getting stiffness and durability without paying a weight penalty that shortens flight time. Whether you are building a heavy-lift multirotor, a long-endurance VTOL, or a compact inspection quadcopter, the airframe is where marginal weight savings compound into meaningful mission gains. This page explains how we engineer carbon fiber UAV parts, what we can produce, and how our manufacturing discipline keeps a hundred-unit fleet indistinguishable from the first article.
+
+For a frame-level brief covering plates, arms, booms, motor mounts, antenna
+areas and prototype-to-fleet planning, use the
+[carbon fiber UAV frames and structures guide](/carbon-fiber-uav-frames-and-structures/).
 
 ## Why Carbon Fiber Dominates Modern UAV Structures
 
@@ -110,3 +114,6 @@ The FAQ schema above covers the most common engineering and sourcing questions. 
 ## Start Your UAV Component Program
 
 If you are specifying a new airframe or resourcing an existing one, talk to our engineering desk. As an experienced UAV Carbon Fiber Components Manufacturer founded in 2013, we can take your drawings from prototype to validated production with the documentation your quality team requires. Reach us directly at **hank@techcarbonworks.com** to request a quote, share STEP files, or schedule a laminate design review. You can also explore our main [TechCarbonWorks site](https://techcarbonworks.com/) and our [carbon fiber manufacturing blog](/blog/) for deeper technical articles on UAV composite design.
+
+For structural frame and airframe components, continue to the
+[carbon fiber UAV frames and structures guide](/carbon-fiber-uav-frames-and-structures/).

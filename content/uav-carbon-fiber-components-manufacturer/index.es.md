@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "Fabricante de Componentes de Fibra de Carbono para UAV"
+title: "Componentes de Carbono para UAV y Drones"
 layout: "landing"
 translationKey: "uav-carbon-fiber-components-manufacturer"
 hero_image: "/images/carbon-fiber-uav-tube-component.webp"
 image_alt: "Tubo de fibra de carbono con pie de montaje moldeado integrado utilizado en estructuras de brazos de UAV"
-description: "TechCarbonWorks es un Fabricante de Componentes de Fibra de Carbono para UAV que construye estructuras de aeronaves, brazos, soportes de motor y placas de carga útil con laminados de carbono optimizados para el vuelo."
+description: "Componentes de fibra de carbono para estructuras UAV, brazos, largueros, soportes de motor y plataformas de carga útil."
 sections:
   - hero
   - capabilities

@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "Carbon Fiber Prototyping Services"
+title: "Carbonfaser-Prototyping und Rapid Tooling"
 layout: "landing"
 translationKey: "carbon-fiber-prototyping-services"
 hero_image: "/images/carbon-fiber-prototype-handling-inspection.webp"
 image_alt: "Techniker prüft ein Carbonfaser-Prototypenrohr vor der Montage"
-description: "Carbon fiber prototyping services with rapid tooling, wet layup and prepreg routes, DFM feedback, and 1-3 week lead times bridging prototype to production."
+description: "Carbonfaser-Prototyping mit schneller Werkzeugfertigung, Nasslaminierung oder Prepreg, DFM-Feedback und Übergang vom Prototyp zur Serie."
 sections:
   - hero
   - capabilities

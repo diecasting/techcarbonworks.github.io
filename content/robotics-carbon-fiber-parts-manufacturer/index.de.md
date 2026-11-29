@@ -6,7 +6,7 @@ robots:
 title: "Robotik Carbonfaserteile-Hersteller"
 layout: "landing"
 translationKey: "robotics-carbon-fiber-parts-manufacturer"
-description: "TechCarbonWorks ist ein Robotik Carbonfaserteile-Hersteller, der Roboterarme, Gantry-Balken und Effektorträger mit geringer Masse, geklebten Einlagen und Toleranz fertigt."
+description: "Kundenspezifische Carbonfaser-Komponenten für Roboterarme, Handgelenke, Endeffektoren und Portalbalken mit technischer Projektprüfung."
 sections:
   - hero
   - capabilities

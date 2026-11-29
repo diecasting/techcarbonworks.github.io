@@ -1,5 +1,5 @@
 ---
-title: "Carbon Fiber Mold Making Service"
+title: "Carbon Fiber Mold Making & Tooling Services"
 layout: "landing"
 translationKey: "carbon-fiber-mold-making-service"
 hero_image: "/images/carbon-fiber-mold-tooling-multi-cavity.webp"

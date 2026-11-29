@@ -3,12 +3,12 @@ robots:
   - index
   - follow
 
-title: "Fabricant de pièces personnalisées en fibre de carbone"
+title: "Pièces en Fibre de Carbone sur Mesure"
 layout: "landing"
 translationKey: "custom-carbon-fiber-parts-manufacturer"
 hero_image: "/images/custom-carbon-fiber-duct-metal-flanges.webp"
 image_alt: "Conduit en fibre de carbone moulé sur mesure avec brides en aluminium collées"
-description: "TechCarbonWorks est un fabricant de pièces personnalisées en fibre de carbone à Huizhou depuis 2013, produisant des pièces en préimprégné et usinées CNC pour les États-Unis, l'Europe et l'Australie avec la qualité ISO 9001 et une traçabilité complète."
+description: "Pièces sur mesure en fibre de carbone depuis 2013 : moulage de préimprégnés, usinage CNC, qualité ISO 9001 et traçabilité complète."
 sections:
   - hero
   - capabilities

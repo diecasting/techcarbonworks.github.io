@@ -6,7 +6,7 @@ robots:
 title: "Luft- und Raumfahrt Carbonfaserteile-Hersteller"
 layout: "landing"
 translationKey: "aerospace-carbon-fiber-parts-manufacturer"
-description: "TechCarbonWorks ist ein Luft- und Raumfahrt Carbonfaserteile-Hersteller, der autoklavenausgehärtete Strukturbauteile, Paneele und Raumfahrtteile mit Rückverfolgbarkeit und CMM fertigt."
+description: "Autoklavengehärtete Carbonfaser-Strukturteile, Paneele und Komponenten mit dokumentierter Rückverfolgbarkeit und CMM-Prüfung für Luft- und Raumfahrtprogramme."
 sections:
   - hero
   - capabilities

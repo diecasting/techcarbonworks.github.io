@@ -1,5 +1,5 @@
 ---
-title: "Carbon Fiber Shapes"
+title: "Custom Carbon Fiber Shapes, Tubes & Profiles"
 layout: "landing"
 translationKey: "carbon-fiber-shapes"
 hero_image: "/images/carbon-fiber-shapes-hub-hero.webp"
@@ -34,6 +34,24 @@ schema:
 ## Carbon Fiber Shapes and Profiles
 
 **Carbon fiber shapes** are the physical forms composite programs are built from: tubes, sheets, plates and the bespoke profiles that turn a drawing into a load-carrying part. At TechCarbonWorks we treat a shape as a manufacturing problem first and a catalog item second. Since 2013 we have produced custom carbon fiber shapes for engineering and sourcing teams in the United States, Europe and Australia, starting from prepreg, consolidated laminate stock, or filament-wound sections and ending with a finished, inspected component. This page explains the shapes we make, how we make them, and how to specify one so your request returns a part that fits and performs.
+
+## Choose the right carbon fiber shape
+
+Start with the geometry and load path, not a preferred stock form. The table below is the shortest route from a component requirement to the right manufacturing conversation.
+
+| Requirement | Shape family | Typical manufacturing route |
+| --- | --- | --- |
+| Straight arm, boom or roller | [Carbon fiber tubes](#carbon-fiber-tubes) | Pultrusion, winding, wrapping or molding, then trimming |
+| Flat frame, bracket or mounting interface | [Sheets and plates](#carbon-fiber-sheets-and-plates) | Consolidated laminate stock, CNC profiling and drilling |
+| Channel, rail or assembly bracket | [Custom profiles](#custom-profiles-and-sections) | Molded near-net blank or worked section with CNC finishing |
+| Integrated mounting feature | Molded shape or bonded assembly | Tooling, cure, machining and insert or fitting installation |
+| Early fit or load validation | Prototype shape | Rapid tooling followed by an agreed [prototyping review](/carbon-fiber-prototyping-services/) |
+
+For UAV frame plates and arms, continue to the
+[carbon fiber UAV frames and structures](/carbon-fiber-uav-frames-and-structures/)
+guide. For robot links, wrist frames and gantry beams, use the
+[carbon fiber robotic arm components](/carbon-fiber-robotic-arm-components/)
+guide.
 
 ![Machined carbon fiber tubes and plates prepared as custom shapes](/images/carbon-fiber-90-degree-elbow-tube.webp "Custom carbon fiber shapes machined from laminate stock")
 

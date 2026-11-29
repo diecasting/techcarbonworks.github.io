@@ -8,7 +8,7 @@ layout: "landing"
 translationKey: "custom-carbon-fiber-parts-manufacturer"
 hero_image: "/images/custom-carbon-fiber-duct-metal-flanges.webp"
 image_alt: "Maßgefertigter Carbonfaser-Kanal mit gebondeten Aluminium-Flanschen"
-description: "TechCarbonWorks ist ein kundenspezifischer Carbonfaserteile-Hersteller in Huizhou seit 2013, der Prepreg- und CNC-bearbeitete Teile für die USA, Europa und Australien mit ISO 9001 Qualität und vollständiger Rückverfolgbarkeit fertigt."
+description: "Kundenspezifische Carbonfaserteile seit 2013: Prepreg-Formung, CNC-Bearbeitung, ISO-9001-Qualität und vollständige Materialrückverfolgbarkeit."
 sections:
   - hero
   - capabilities

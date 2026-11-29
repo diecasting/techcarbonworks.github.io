@@ -1,5 +1,5 @@
 ---
-title: "Carbon Fiber Prototyping Services"
+title: "Carbon Fiber Prototyping & Rapid Tooling"
 layout: "landing"
 translationKey: "carbon-fiber-prototyping-services"
 hero_image: "/images/carbon-fiber-prototype-handling-inspection.webp"
@@ -194,7 +194,7 @@ Because prototype and production share a method, the per-part cost seen at proto
 
 Our prototype work spans UAV frames and arms, aerospace brackets, motorsport aero devices, robotics links, and medical housings. Each brings different priorities: aerospace needs traceable prepreg data, motorsport needs fast iteration, robotics needs stiff-light geometry. We tune the prototype route to the sector's real constraint rather than applying one method to all.
 
-For deeper background, our [carbon fiber prototyping services](https://techcarbonworks.com/carbon-fiber-prototyping-services/) main page outlines program steps, and the [carbon fiber manufacturing blog](/blog/) shares recent case studies. Start from our [carbon fiber manufacturing services](/carbon-fiber-manufacturing-services/) overview or the [custom carbon fiber parts manufacturer](/custom-carbon-fiber-parts-manufacturer/) profile. Related capabilities include [CNC machining carbon fiber parts](/cnc-machining-carbon-fiber-parts/), [carbon fiber mold making service](/carbon-fiber-mold-making-service/), [aerospace carbon fiber parts](/aerospace-carbon-fiber-parts-manufacturer/), and [robotics carbon fiber parts](/robotics-carbon-fiber-parts-manufacturer/). The [UAV carbon fiber components](/uav-carbon-fiber-components-manufacturer/) and [motorsport carbon fiber parts](/motorsport-carbon-fiber-parts-manufacturer/) pages show sector examples.
+For deeper background, this page outlines the prototype route and the [carbon fiber manufacturing blog](/blog/) provides process and material guides. Start from our [carbon fiber manufacturing services](/carbon-fiber-manufacturing-services/) overview or the [custom carbon fiber parts manufacturer](/custom-carbon-fiber-parts-manufacturer/) profile. Related capabilities include [CNC machining carbon fiber parts](/cnc-machining-carbon-fiber-parts/), [carbon fiber mold making service](/carbon-fiber-mold-making-service/), [aerospace carbon fiber parts](/aerospace-carbon-fiber-parts-manufacturer/), and [robotics carbon fiber parts](/robotics-carbon-fiber-parts-manufacturer/). The [UAV carbon fiber components](/uav-carbon-fiber-components-manufacturer/) and [motorsport carbon fiber parts](/motorsport-carbon-fiber-parts-manufacturer/) pages cover industry-specific requirements.
 
 ## Why TechCarbonWorks
 
