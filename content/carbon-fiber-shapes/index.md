@@ -105,6 +105,10 @@ This disciplined sequence is why a shape machined today matches one machined mon
 
 ## Material and Layup Considerations for Shapes
 
+For a requirement-led comparison of fiber architecture, resin, core, process
+and validation, use the
+[carbon fiber materials selection guide](/blog/carbon-fiber-material-selection-guide/).
+
 The right material sets the ceiling on what a shape can do. We commonly run Toray T300, T700 and T800 prepreg, 3K twill and plain weaves, forged carbon and carbon-kevlar hybrids, all cold-stored and lot-tracked. Unidirectional layup gives predictable stiffness along a tube axis; woven cloth handles multi-axis loads and shows the classic cosmetic weave; forged carbon suits organic shapes where isotropy matters more than grain. For a shape that must carry load we advise the fiber architecture during quotation rather than after molding, because re-laying a cured part is not an option. Hybrid glass-carbon layups can trim cost where only part of a shape is structural.
 
 ## Applications for Custom Carbon Fiber Shapes

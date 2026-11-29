@@ -53,6 +53,9 @@ Each cycle follows the same sequence:
 Phase 2A execution evidence and commercial growth records are in
 `phase-2a/README.md`.
 
+Phase 2B cluster expansion and technical content evidence is in
+`phase-2b/README.md`.
+
 ## Non-negotiable evidence rule
 
 Do not state that traffic, rankings, AI citations, backlinks or inquiries

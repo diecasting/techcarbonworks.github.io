@@ -49,7 +49,7 @@ We are proud of our global footprint. Roughly half of our output ships to North 
 
 As a custom carbon fiber parts manufacturer, our capability stack is organized so that a single program can move from concept to volume without leaving our building. The core capabilities include:
 
-- **Engineering and tooling design** — we review customer CAD, recommend draft, radii and datum strategy, and produce mold drawings.
+- **Engineering and tooling design** — we review customer CAD, recommend draft, radii and datum strategy, and produce mold drawings through our [carbon fiber DFM review](/carbon-fiber-design-for-manufacturability/).
 - **Mold making** — CNC-machined aluminum and steel tools, composite tooling for prototypes, and soft tooling for low-volume runs.
 - **Prepreg layup** — hand layup of Toray T300, T700 and T800 prepreg in twill, plain and unidirectional formats.
 - **Curing** — vacuum bagging for non-critical parts and autoclave curing for aerospace-grade laminates.

@@ -52,6 +52,12 @@
   weight = 5
 
 [[main]]
+  name = "Carbon Fiber DFM Review"
+  url = "/carbon-fiber-design-for-manufacturability/"
+  parent = "services"
+  weight = 6
+
+[[main]]
   name = "Industries"
   url = "/uav-carbon-fiber-components-manufacturer/"
   weight = 4
@@ -168,6 +174,12 @@
   url = "/carbon-fiber-mold-making-service/"
   parent = "services"
   weight = 5
+
+[[footer]]
+  name = "Carbon Fiber DFM Review"
+  url = "/carbon-fiber-design-for-manufacturability/"
+  parent = "services"
+  weight = 6
 
 [[footer]]
   identifier = "industries"

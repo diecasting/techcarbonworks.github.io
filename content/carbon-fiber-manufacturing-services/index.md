@@ -100,6 +100,9 @@ We document these parameters in a control plan attached to every production rele
 
 ## Material Options
 
+For a structured selection method, read the
+[carbon fiber materials selection guide](/blog/carbon-fiber-material-selection-guide/).
+
 Our carbon fiber manufacturing services support a wide material set so we can match the right fiber to the job:
 
 | Material | Strength tier | Common application |
