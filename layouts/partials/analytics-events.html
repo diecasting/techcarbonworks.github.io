@@ -1,0 +1,9 @@
+{{- with .Site.Params.analytics -}}
+  {{- if and .enable_rfq_events .google_analytics_id -}}
+    {{- $events := resources.Get "js/analytics-events.js" | minify | fingerprint -}}
+    <script>
+      window.__TCW_ANALYTICS__ = { enabled: true };
+    </script>
+    <script defer src="{{ $events.RelPermalink }}"></script>
+  {{- end -}}
+{{- end -}}

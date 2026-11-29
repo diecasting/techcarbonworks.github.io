@@ -53,6 +53,9 @@ jobs:
       - name: Run Growth Audit
         run: python scripts/growth-audit.py ./public
 
+      - name: Run Cumulative Release Check
+        run: python scripts/release-check.py ./public
+
       - name: Verify hreflang tags
         run: |
           echo "Checking hreflang tags in built output..."
