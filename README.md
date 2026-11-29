@@ -41,3 +41,6 @@ documented in
 Phase 2C release readiness, measurement infrastructure, evidence register and
 release runbook are in
 [`docs/seo-growth/phase-2c/`](docs/seo-growth/phase-2c/README.md).
+
+Phase 2D controlled release, production verification and Day 0 baseline are in
+[`docs/seo-growth/phase-2d/`](docs/seo-growth/phase-2d/README.md).

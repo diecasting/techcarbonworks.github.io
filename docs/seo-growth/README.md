@@ -59,6 +59,9 @@ Phase 2B cluster expansion and technical content evidence is in
 Phase 2C release readiness, measurement and evidence controls are in
 `phase-2c/README.md`.
 
+Phase 2D controlled release, production verification and growth operations
+handoff are in `phase-2d/README.md`.
+
 ## Non-negotiable evidence rule
 
 Do not state that traffic, rankings, AI citations, backlinks or inquiries
