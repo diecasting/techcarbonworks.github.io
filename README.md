@@ -33,3 +33,7 @@ backlog and Phase 2 roadmap are in
 Phase 2A commercial search execution, cannibalization, competitor, backlink and
 verification evidence is indexed in
 [`docs/seo-growth/phase-2a/`](docs/seo-growth/phase-2a/README.md).
+
+Phase 2B content-cluster, engineering-guide and cannibalization boundaries are
+documented in
+[`docs/seo-growth/phase-2b/`](docs/seo-growth/phase-2b/README.md).

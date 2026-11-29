@@ -37,6 +37,9 @@ frames and bearing or actuator interfaces, use the
 [carbon fiber robotic arm components guide](/carbon-fiber-robotic-arm-components/).
 It includes an RFQ checklist and a prototype-to-production sequence.
 
+For the engineering decisions behind moving mass, stiffness, joints and
+validation, read the [carbon fiber robot arm design guide](/blog/carbon-fiber-robot-arm-design/).
+
 ## Robot Arms and Links
 
 The articulated arm is the heart of any manipulator, and its links are the components where carbon fiber pays the largest dividend. A traditional aluminum link carries inertia that the joint motor must overcome on every acceleration and brake. We replace that link with a carbon laminate tuned so the bending and torsional stiffness match the load case at a fraction of the mass. As a Robotics Carbon Fiber Parts Manufacturer we design each link around its actual moment demand, placing unidirectional carbon along the bending axis and woven cloth where impact or handling abuse is likely. The outcome is an arm that reaches its target faster and stops on it.
@@ -109,3 +112,5 @@ If you are designing a new manipulator or resourcing an existing one, talk to ou
 
 For articulated systems, start with the dedicated
 [robotic arm component guide](/carbon-fiber-robotic-arm-components/).
+The [robot arm design guide](/blog/carbon-fiber-robot-arm-design/) explains
+the structural and interface questions before quotation.

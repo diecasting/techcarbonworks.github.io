@@ -38,6 +38,10 @@ For a frame-level brief covering plates, arms, booms, motor mounts, antenna
 areas and prototype-to-fleet planning, use the
 [carbon fiber UAV frames and structures guide](/carbon-fiber-uav-frames-and-structures/).
 
+For the airframe-level design decisions behind tubes, plates, propulsion
+interfaces, vibration and RF layout, read the
+[carbon fiber drone frame design guide](/blog/carbon-fiber-drone-frame-design/).
+
 ## Why Carbon Fiber Dominates Modern UAV Structures
 
 Unmanned aerial vehicles live and die by their mass budget. Every gram added to the structure must be lifted by the rotors for the entire mission, so airframe weight directly erodes payload capacity, range, and hover efficiency. Carbon fiber reinforced polymer (CFRP) offers a specific stiffness several times that of aluminum at roughly half the density, which makes it the default choice for performance-oriented airframes. As a dedicated UAV Carbon Fiber Components Manufacturer, we do not treat carbon as a cosmetic upgrade; we treat it as a load-bearing system where fiber direction, resin content, and cure quality decide whether a boom survives a hard landing or a motor mount holds torque through thousands of flight cycles.
@@ -117,3 +121,5 @@ If you are specifying a new airframe or resourcing an existing one, talk to our 
 
 For structural frame and airframe components, continue to the
 [carbon fiber UAV frames and structures guide](/carbon-fiber-uav-frames-and-structures/).
+The [drone frame design guide](/blog/carbon-fiber-drone-frame-design/) explains
+the structural and interface inputs before quotation.

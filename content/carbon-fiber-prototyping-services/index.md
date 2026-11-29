@@ -67,6 +67,11 @@ The two dominant laminating methods each suit different prototype goals. **Wet l
 
 ## Design-for-Composites Feedback (DFM)
 
+The same review is available as a focused
+[carbon fiber design for manufacturability service](/carbon-fiber-design-for-manufacturability/)
+for projects that need to resolve tooling and geometry questions before a
+prototype is selected.
+
 The single biggest source of wasted prototype budget is a CAD model drawn like a metal part. Carbon fiber hates sharp internal corners, uniform thin sections, and flat bond faces without draft. Our DFM review, included with every prototype, flags these issues and proposes fixes: generous radii to avoid stress concentration and layup bridging, taper so the part releases from the mold, balanced wall thickness to prevent warpage, and bonded inserts placed where the laminate can carry the load.
 
 We return marked-up drawings and a short engineering note so your team understands not just what to change but why. This feedback loop is where most programs save their real money, because a corrected design prototypes once instead of three times.

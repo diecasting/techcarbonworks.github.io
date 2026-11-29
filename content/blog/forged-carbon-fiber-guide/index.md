@@ -14,6 +14,9 @@ Looking for tubes, plates or molded sections rather than an explanation of
 forged material? Compare the available forms in our
 [carbon fiber shapes and profiles guide](/carbon-fiber-shapes/).
 
+For a broader comparison of continuous, woven, chopped and hybrid material
+choices, see the [carbon fiber materials selection guide](/blog/carbon-fiber-material-selection-guide/).
+
 ![Carbon fiber square bar profile showing a visible 3K twill weave](/images/carbon-fiber-square-bar-profile.webp "Carbon fiber twill weave surface")
 
 *Forged carbon fiber's marbled look comes from randomly oriented chopped tow, not a woven pattern.*

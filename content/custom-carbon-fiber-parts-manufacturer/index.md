@@ -139,6 +139,9 @@ A strength of our custom carbon fiber parts manufacturer model is the smooth tra
 
 ## Design for Manufacturability Tips
 
+For a structured CAD and tooling review before release, use the
+[carbon fiber design for manufacturability service](/carbon-fiber-design-for-manufacturability/).
+
 As a custom carbon fiber parts manufacturer, we help customers avoid common pitfalls early. Generous draft angles ease part release from the mold, while minimum radii of one to two millimeters prevent resin starvation at corners. Call out critical datums on the drawing so we machine those features rather than relying on the molded surface, and avoid ultra-thin sections that warp during cure. Where a part must bolt to metal, design for molded-in or post-installed inserts rather than tapped holes in the laminate. Applying these principles during design reduces tooling revisions, shortens lead time and improves the consistency of every custom part we ship to the US, Europe and Australia. Our engineers review each new drawing against this checklist before any mold metal is cut, which is a key reason our first-article acceptance rate stays high.
 
 ## RFQ to Delivery Workflow

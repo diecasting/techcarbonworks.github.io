@@ -362,3 +362,13 @@ sort_order = 13
 [en.carbon-fiber-uav-frames-and-structures]
 name = "Carbon Fiber UAV Frames and Structures"
 description = "Custom carbon fiber UAV frame plates, arms, booms, motor mounts, payload plates and structural components for drone programs from prototype through production."
+
+[[services]]
+id = "carbon-fiber-design-for-manufacturability"
+schema_type = "Service"
+url_path = "/carbon-fiber-design-for-manufacturability/"
+sort_order = 14
+
+[en.carbon-fiber-design-for-manufacturability]
+name = "Carbon Fiber Design for Manufacturability"
+description = "Carbon fiber DFM review for geometry, laminate direction, tooling, inserts, machining datums, inspection and prototype-to-production planning."

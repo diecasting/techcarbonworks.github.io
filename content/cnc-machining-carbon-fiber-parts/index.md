@@ -40,6 +40,10 @@ schema:
 
 ## Why Carbon Fiber Needs a Specialized Machining Process
 
+If the drawing is still under development, start with the
+[carbon fiber DFM review](/carbon-fiber-design-for-manufacturability/) so
+machining datums and access are considered before tooling.
+
 Carbon fiber reinforced polymer (CFRP) is not a uniform metal. It is a layered composite of high-strength carbon tow embedded in an epoxy or thermoplastic matrix. The fibers are harder than tool steel, the matrix is abrasive, and the laminate structure is prone to interlaminar splitting when a cutting edge pulls rather than shears. A standard end mill designed for aluminum will quickly wear, generate heat that softens the resin, and tear plies apart at the edge. That is why dedicated **CNC machining carbon fiber parts** programs start with tool selection and fixturing, not just a CAD-to-G-code pipeline.
 
 Our machining group works from your STEP, IGES, or DWG files and treats every job as a composite-cutting problem first and a geometry problem second. The goal is a chip-free, sealed edge, a dimension that holds across the full production run, and a surface that needs no secondary filler before bonding or coating.
