@@ -37,3 +37,7 @@ verification evidence is indexed in
 Phase 2B content-cluster, engineering-guide and cannibalization boundaries are
 documented in
 [`docs/seo-growth/phase-2b/`](docs/seo-growth/phase-2b/README.md).
+
+Phase 2C release readiness, measurement infrastructure, evidence register and
+release runbook are in
+[`docs/seo-growth/phase-2c/`](docs/seo-growth/phase-2c/README.md).

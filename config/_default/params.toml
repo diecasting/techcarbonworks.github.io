@@ -32,6 +32,9 @@ keywords = ["carbon fiber parts manufacturer", "custom carbon fiber parts", "OEM
 # Google Analytics (gtag.js)
 [analytics]
   google_analytics_id = "G-0ZJ5T5H42Z"
+  # Phase 2C event instrumentation is staged but intentionally inactive until
+  # analytics QA and consent/account approval are complete.
+  enable_rfq_events = false
 
 # Homepage configuration
 [homepage]

@@ -56,6 +56,9 @@ Phase 2A execution evidence and commercial growth records are in
 Phase 2B cluster expansion and technical content evidence is in
 `phase-2b/README.md`.
 
+Phase 2C release readiness, measurement and evidence controls are in
+`phase-2c/README.md`.
+
 ## Non-negotiable evidence rule
 
 Do not state that traffic, rankings, AI citations, backlinks or inquiries
