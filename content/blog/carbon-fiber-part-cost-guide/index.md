@@ -1,5 +1,5 @@
 ---
-title: "What Drives the Cost of Custom Carbon Fiber Parts? A Buyer's Guide"
+title: "What Drives Custom Carbon Fiber Part Cost?"
 date: 2026-07-25
 draft: false
 description: "Discover what drives custom carbon fiber part cost: tooling, material grade, complexity, process, volume, finishing and inspection, with savings tips."

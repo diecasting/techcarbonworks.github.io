@@ -9,4 +9,12 @@
      English: https://example.com/aluminum-die-casting/  → canonical = same URL
      German:  https://example.com/de/aluminum-die-casting/ → canonical = same URL
    ========================================================================= */ -}}
-<link rel="canonical" href="{{ .Permalink }}">
+{{- $canonical := .Permalink -}}
+{{- if in (slice "home" "section" "taxonomy" "term") .Kind -}}
+  {{- with .Paginator -}}
+    {{- if gt .PageNumber 1 -}}
+      {{- $canonical = .URL | absURL -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<link rel="canonical" href="{{ $canonical }}">

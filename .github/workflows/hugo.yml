@@ -42,13 +42,16 @@ jobs:
           python-version: '3.12'
 
       - name: Build with Hugo
-        run: hugo --environment production --gc --minify
+        run: hugo --environment production --gc --minify --cleanDestinationDir
 
       - name: Run Schema Check
         run: python scripts/schema-check.py ./public
 
       - name: Run Multilingual SEO Check
         run: python scripts/seo-check.py ./public
+
+      - name: Run Growth Audit
+        run: python scripts/growth-audit.py ./public
 
       - name: Verify hreflang tags
         run: |

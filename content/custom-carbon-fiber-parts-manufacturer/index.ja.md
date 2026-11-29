@@ -182,4 +182,4 @@ TechCarbonWorksは2013年に中国・恵州で創業した**カスタムカー�
 
 今後のプログラムのためにカスタムカーボンファイバー部品メーカーを選定されている場合、ご相談を歓迎します。図面、目標数量、性能要件をお送りいただければ、現実的なリードタイムスケジュールと初物計画を含む透明な見積を返信します。
 
-エンジニアリングチームへの直接のお問い合わせは **hank@techcarbonworks.com** まで。また、メインサイト [TechCarbonWorks](https://techcarbonworks.com/) および専用の[カスタムカーボンファイバー部品メーカー](https://techcarbonworks.com/custom-carbon-fiber-parts-manufacturer/)ページもご覧ください��2013年以来、当社は米国、欧州、オーストラリアのチームがカーボンファイバーのコンセプトを信頼性の高い軽量生産部品に転換するのを支援してきました。お客様の部品もお作りできることを楽しみにしています。実践的なエンジニアリング知見については、[カーボンファイバー製造ブログ](https://techcarbonworks.com/carbon-fiber-manufacturing-blog/)で設計、材料、プロセス選択に関するガイダンスを公開しています。
+エンジニアリングチームへの直接のお問い合わせは **hank@techcarbonworks.com** まで。また、メインサイト [TechCarbonWorks](https://techcarbonworks.com/) および専用の[カスタムカーボンファイバー部品メーカー](https://techcarbonworks.com/custom-carbon-fiber-parts-manufacturer/)ページもご覧ください��2013年以来、当社は米国、欧州、オーストラリアのチームがカーボンファイバーのコンセプトを信頼性の高い軽量生産部品に転換するのを支援してきました。お客様の部品もお作りできることを楽しみにしています。実践的なエンジニアリング知見については、[カーボンファイバー製造ブログ](/blog/)で設計、材料、プロセス選択に関するガイダンスを公開しています。

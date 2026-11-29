@@ -14,18 +14,48 @@ Default public_dir: ./public
 
 import json
 import os
-import re
 import sys
 from pathlib import Path
 from collections import Counter
+from html.parser import HTMLParser
+
+
+class JsonLdExtractor(HTMLParser):
+    """Extract JSON-LD blocks without depending on quoted/minified HTML."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.blocks = []
+        self._capture = False
+        self._parts = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "script":
+            return
+        attr_map = {name.lower(): value for name, value in attrs}
+        if (attr_map.get("type") or "").lower() == "application/ld+json":
+            self._capture = True
+            self._parts = []
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "script" and self._capture:
+            value = "".join(self._parts).strip()
+            if value:
+                self.blocks.append(value)
+            self._capture = False
+            self._parts = []
+
+    def handle_data(self, data):
+        if self._capture:
+            self._parts.append(data)
 
 
 def extract_jsonld(html_content):
     """Extract all JSON-LD blocks from HTML."""
-    pattern = r'<script\s+type=["\']application/ld\+json["\']>(.*?)</script>'
-    matches = re.findall(pattern, html_content, re.DOTALL)
+    extractor = JsonLdExtractor()
+    extractor.feed(html_content)
     blocks = []
-    for match in matches:
+    for match in extractor.blocks:
         match = match.strip()
         if match:
             try:

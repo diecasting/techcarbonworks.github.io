@@ -20,6 +20,6 @@
     {{- end -}}
   </div>
   <div class="footer-bottom">
-    <p>&copy; {{ now.Format "2006" }} {{ .Site.Params.footer.copyright | default .Site.Title }}. {{ i18n "allRightsReserved" }} &middot; <a href="{{ .Site.BaseURL | relLangURL }}">{{ i18n "footerTagline" }}</a></p>
+    <p>&copy; {{ now.Format "2006" }} {{ .Site.Params.footer.copyright | default .Site.Title }} &middot; <a href="{{ .Site.Home.RelPermalink }}">{{ i18n "footerTagline" }}</a></p>
   </div>
 </footer>

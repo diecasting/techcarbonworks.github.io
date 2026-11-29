@@ -204,4 +204,4 @@ TechCarbonWorksは2013年に中国・恵州で創業し、統合型の**カー�
 
 垂直統合され、透明性があり、輸出対応のカーボンファイバー製造サービスをお探しのプログラムを検討されている場合、喜んでお手伝いします。図面、目標数量、性能目標をお送りいただければ、マイルストーンスケジュール付きの明確な見積を返信します。
 
-エンジニアリングチームへの直接のお問い合わせは **hank@techcarbonworks.com** まで。また、メインサイト [TechCarbonWorks](https://techcarbonworks.com/) および詳細な[カーボンファイバー製造サービス](https://techcarbonworks.com/carbon-fiber-manufacturing-services/)ページもご覧ください。2013年以来、当社は米国、欧州、オーストラリアの企業がカーボンファイバー設計を信頼性の高い生産部品に転換するのを支援してきました。次のプロジェクトもお手伝いできることを楽しみにしています。より深いプロセス知見については、[カーボンファイバー製造ブログ](https://techcarbonworks.com/carbon-fiber-manufacturing-blog/)で実践的なエンジニアリングガイダンスを公開しています。
+エンジニアリングチームへの直接のお問い合わせは **hank@techcarbonworks.com** まで。また、メインサイト [TechCarbonWorks](https://techcarbonworks.com/) および詳細な[カーボンファイバー製造サービス](https://techcarbonworks.com/carbon-fiber-manufacturing-services/)ページもご覧ください。2013年以来、当社は米国、欧州、オーストラリアの企業がカーボンファイバー設計を信頼性の高い生産部品に転換するのを支援してきました。次のプロジェクトもお手伝いできることを楽しみにしています。より深いプロセス知見については、[カーボンファイバー製造ブログ](/blog/)で実践的なエンジニアリングガイダンスを公開しています。

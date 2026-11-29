@@ -7,13 +7,20 @@
 {{- $org := hugo.Data.schema.organization -}}
 {{- $localized := index $org $lang -}}
 {{- $heroSrc := .Params.hero_image | default .Params.image | default site.Params.images.default_hero -}}
+{{- $heroDims := index hugo.Data.image_dimensions.images (path.Base $heroSrc) -}}
+{{- $heroWidth := 1920 -}}
+{{- $heroHeight := 1080 -}}
+{{- with $heroDims -}}
+  {{- $heroWidth = index . 0 -}}
+  {{- $heroHeight = index . 1 -}}
+{{- end -}}
 <section class="section section-hero">
   {{- with $heroSrc -}}
   {{ partial "image.html" (dict
     "src" $heroSrc
     "alt" ($.Params.image_alt | default site.Params.images.default_alt)
-    "width" 1920
-    "height" 1080
+    "width" $heroWidth
+    "height" $heroHeight
     "class" "hero-bg"
     "loading" "eager"
     "decoding" "async"

@@ -4,9 +4,11 @@
   <header class="article-header">
     <h1>{{ .Title }}</h1>
     {{ with .Description }}<p class="article-description">{{ . }}</p>{{ end }}
-    {{ if not .IsHome }}
+    {{ if or (not .Date.IsZero) .Params.tags }}
     <div class="article-meta">
+      {{ if not .Date.IsZero }}
       <time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      {{ end }}
       {{ with .Params.tags }}
       <span class="article-tags">
         {{ range . }}<span class="tag">{{ . }}</span>{{ end }}

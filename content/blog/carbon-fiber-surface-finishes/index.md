@@ -1,5 +1,5 @@
 ---
-title: "Carbon Fiber Surface Finishes: Gloss, Matte, Paint and Clear Coat Options"
+title: "Carbon Fiber Surface Finishes: Which One to Choose?"
 date: 2026-07-23
 draft: false
 description: "Explore carbon fiber surface finishes: clear-coated twill, matte, satin, painted, UV protection, defect classes and a finish specification table."

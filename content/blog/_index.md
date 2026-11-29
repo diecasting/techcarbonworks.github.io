@@ -1,4 +1,6 @@
 ---
 title: "Carbon Fiber Manufacturing Resources"
-description: "Technical guides on carbon fiber manufacturing from TechCarbonWorks: process selection, materials, surface finishes, forged carbon and cost drivers for custom parts."
+description: "Technical guides to carbon fiber manufacturing: process selection, materials, surface finishes, forged carbon and custom part cost."
+aliases:
+  - /carbon-fiber-manufacturing-blog/
 ---

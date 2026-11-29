@@ -1,0 +1,13 @@
+{{- $src := .Destination -}}
+{{- if not (findRE "^https?://" $src) -}}
+  {{- $src = $src | relURL -}}
+{{- end -}}
+{{- $dims := index hugo.Data.image_dimensions.images (path.Base .Destination) -}}
+<img
+  src="{{ $src }}"
+  alt="{{ .Text | plainify }}"
+  {{- with $dims }} width="{{ index . 0 }}" height="{{ index . 1 }}"{{ end }}
+  {{- with .Title }} title="{{ . }}"{{ end }}
+  loading="lazy"
+  decoding="async"
+>

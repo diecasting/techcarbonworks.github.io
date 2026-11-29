@@ -4,7 +4,7 @@ layout: "landing"
 translationKey: "request-a-quote"
 hero_image: "/images/carbon-fiber-manufacturing-facility-exterior.webp"
 image_alt: "Exterior of the TechCarbonWorks carbon fiber manufacturing facility in Huizhou, China"
-description: "How to prepare an RFQ for custom carbon fiber parts — drawings, materials, tolerances, quantities, finish, inspection and lead time — and send it through our quote form."
+description: "Prepare an RFQ for custom carbon fiber parts: drawings, materials, tolerances, quantities, finish, inspection and lead time. Send it through our quote form."
 sections:
   - hero
   - rfq
