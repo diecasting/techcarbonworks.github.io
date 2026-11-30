@@ -59,6 +59,9 @@ Phase 2B cluster expansion and technical content evidence is in
 Phase 2C release readiness, measurement and evidence controls are in
 `phase-2c/README.md`.
 
+Phase 2E search intelligence, indexing readiness and the prioritized organic
+growth backlog are in `phase-2e/README.md`.
+
 ## Non-negotiable evidence rule
 
 Do not state that traffic, rankings, AI citations, backlinks or inquiries

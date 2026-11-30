@@ -41,3 +41,6 @@ documented in
 Phase 2C release readiness, measurement infrastructure, evidence register and
 release runbook are in
 [`docs/seo-growth/phase-2c/`](docs/seo-growth/phase-2c/README.md).
+
+Phase 2E search intelligence, URL inventory and growth opportunity backlog are
+in [`docs/seo-growth/phase-2e/`](docs/seo-growth/phase-2e/README.md).
