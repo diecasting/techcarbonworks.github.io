@@ -115,16 +115,54 @@ and 0 issues, so the shell summary is a counting/quotation limitation rather
 than an RFQ regression. The expected English-versus-translation page-count
 warning remains.
 
-## Remaining verification gap
+## Responsive browser verification
 
-The pull-request workflow skips its Pages artifact upload, and the run exposes
-no downloadable artifact or preview URL. Responsive browser screenshots at
-390px and desktop width therefore could not be captured against the CI output
-without changing CI or bypassing host policy.
+The successful pull-request workflow exposes no downloadable Pages artifact or
+preview URL. A local browser preview was therefore assembled from the existing
+generated request-a-quote pages, the candidate form markup, the five locale
+strings and the candidate `.form-note` CSS. This preview did not invoke the
+blocked Hugo executable or alter the repository output.
 
-Static inspection confirms the note is inserted inside the existing form
-container, uses the unchanged responsive form layout, has conservative padding,
-and permits the email link to wrap with `overflow-wrap: anywhere`. This is not a
-substitute for a browser screenshot.
+Tested in the authorized ChatGPT in-app browser at:
+
+- 390 x 844 px;
+- 1280 x 800 px.
+
+Tested URLs:
+
+- `http://127.0.0.1:8766/request-a-quote/`
+- `http://127.0.0.1:8766/de/request-a-quote/`
+- `http://127.0.0.1:8766/es/request-a-quote/`
+- `http://127.0.0.1:8766/fr/request-a-quote/`
+- `http://127.0.0.1:8766/ja/request-a-quote/`
+
+Results:
+
+| Language | Mobile note height | Desktop note height | Overflow or clipping |
+| --- | ---: | ---: | --- |
+| English | 213 px | 107 px | None |
+| German | 292 px | 134 px | None |
+| Spanish | 266 px | 107 px | None |
+| French | 266 px | 134 px | None |
+| Japanese | 266 px | 107 px | None |
+
+At both viewports:
+
+- the form remained inside the viewport;
+- the notice remained inside the form;
+- the contact email remained inside the notice;
+- the notice had no internal horizontal overflow;
+- document width stayed below viewport width;
+- the submit button remained visible with 28 px separation from the notice;
+- no file input or attachment field was present;
+- the localized notice text rendered with the exact expected email address.
+
+English and German mobile screenshots and an English desktop screenshot were
+visually inspected. The remaining languages were verified through rendered DOM
+measurements and localized text extraction.
+
+The preview is not a substitute for the CI build. It is a source-accurate visual
+harness used only to cover the missing responsive evidence; CI remains the
+authority for the complete generated site.
 
 No live RFQ or email was submitted.
