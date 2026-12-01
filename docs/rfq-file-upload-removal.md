@@ -166,3 +166,118 @@ harness used only to cover the missing responsive evidence; CI remains the
 authority for the complete generated site.
 
 No live RFQ or email was submitted.
+
+## Production release and live verification
+
+### Release identity
+
+- Original production baseline:
+  `49c5d8df3bfd9f819c53bcdc7d13e60766e9d665`
+- Approved candidate head:
+  `74e8939e29ef47ffe3be853e15276500dd040d9b`
+- Pull request:
+  `https://github.com/diecasting/techcarbonworks.github.io/pull/5`
+- Merge method: merge commit
+- Merge commit and verified production source:
+  `900bd0ca71616b94e6124cc369e86b73c3753966`
+- Merge result: **SUCCESS**
+
+The pull request was reviewed before merge. Its source changed only the shared
+RFQ renderers, five locale strings, relevant RFQ guidance, form-note styling,
+the cumulative release checker and related documentation. Formspree,
+GA4/GTM, analytics activation, workflow, hosting and language configuration
+files were unchanged.
+
+### Deployment
+
+- Workflow: `Hugo Build & Deploy`
+- Trigger: push to `main`
+- Run: `46610204868`
+- URL:
+  `https://github.com/diecasting/techcarbonworks.github.io/actions/runs/46610204868`
+- Build job: **SUCCESS**
+- Deploy job: **SUCCESS**
+- Started: 2026-12-01 08:47:35 UTC
+- Completed: 2026-12-01 08:48:04 UTC
+
+The production build reran the Hugo build, schema audit, multilingual SEO audit,
+growth audit and cumulative release check. The release checker again found 67
+RFQ forms, 0 errors and 0 warnings. The deployment was produced from
+`900bd0ca71616b94e6124cc369e86b73c3753966`.
+
+### Live browser checks
+
+The actual production site was inspected in the authorized ChatGPT in-app
+browser at 390 x 844 px and 1280 x 800 px:
+
+| Language | Production URL | Live result |
+| --- | --- | --- |
+| English | `https://techcarbonworks.com/request-a-quote/` | PASS |
+| German | `https://techcarbonworks.com/de/request-a-quote/` | PASS |
+| Spanish | `https://techcarbonworks.com/es/request-a-quote/` | PASS |
+| French | `https://techcarbonworks.com/fr/request-a-quote/` | PASS |
+| Japanese | `https://techcarbonworks.com/ja/request-a-quote/` | PASS |
+
+All five localized notices rendered with the correct wording and a visible,
+clickable `hank@techcarbonworks.com` link. At mobile width the notices measured
+213 px (English), 292 px (German), 266 px (Spanish), 266 px (French) and 266 px
+(Japanese). At desktop width they measured 107 px, 134 px, 107 px, 134 px and
+107 px respectively.
+
+In every language and viewport:
+
+- the page document remained narrower than the viewport;
+- the notice stayed within the form with no internal horizontal overflow;
+- the email link was fully visible and not clipped;
+- all form fields and submit buttons were visible and correctly spaced;
+- no field, notice or button overlapped or was cut off;
+- no file input or `attachment` field existed.
+
+Screenshots of the complete form controls, notices and submit-button regions
+were visually inspected at both target sizes for all five languages.
+
+### Live form integrity
+
+Every live quote form retained:
+
+- action `https://formspree.io/f/mqerjlky`;
+- `method="POST"` and `enctype="multipart/form-data"`;
+- `_subject`, `_next`, `_language` and `source_page` fields;
+- required name, company, email and project-details fields;
+- email input validation, quantity constraints, autocomplete and honeypot;
+- localized `_next` confirmation paths;
+- seven visible input/textarea controls and a visible submit button.
+
+Browser security controls redact hidden-field values in page evaluation, so
+the localized values themselves were verified in the generated CI output and
+source. Their presence in each live form was separately confirmed.
+
+### Confirmation and adjacent routes
+
+All localized confirmation routes returned HTTP 200 and rendered the expected
+language:
+
+- `/thank-you/`
+- `/de/thank-you/`
+- `/es/thank-you/`
+- `/fr/thank-you/`
+- `/ja/thank-you/`
+
+Each rendered page declared `noindex`, and none of the five routes appeared in
+the production sitemap. The production home page, `robots.txt` and `sitemap.xml`
+remained available.
+
+### Regression and safety checks
+
+- GA4 remains configured as `G-0ZJ5T5H42Z`.
+- No GTM container was configured before or after this release.
+- The RFQ analytics extension remains disabled and its script is not loaded.
+- Formspree endpoint and account configuration were not changed.
+- No other form implementation, language configuration, DNS, hosting or access
+  setting was changed.
+- No live RFQ was submitted and no test email was sent.
+- Formspree email delivery was not tested.
+
+The only remaining evidence limitation is that delivery through Formspree was
+intentionally not exercised. No live page, layout, form-integrity or
+confirmation-route verification gap remains.
