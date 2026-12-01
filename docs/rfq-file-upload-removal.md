@@ -58,7 +58,73 @@ The form now explains that customers should:
 
 ## Validation constraints
 
-The host application-control policy blocks the local Hugo executable. No
-generated-output or browser verification was performed against the modified
-templates. Source-level and existing generated-artifact audits are documented in
-the final branch report.
+The host application-control policy blocks the local Hugo executable. The
+existing approved GitHub Actions workflow was therefore used for generated-site
+verification.
+
+## GitHub Actions verification
+
+- Candidate commit:
+  `1c8accc20bf21c4bcbe8c093a35111e775a47b74`
+- Workflow: `Hugo Build & Deploy`
+- Run: `46606297223`
+- URL:
+  `https://github.com/diecasting/techcarbonworks.github.io/actions/runs/46606297223`
+- Result: **SUCCESS**
+- Deployment job: skipped as expected for an unmerged pull request
+
+The production build succeeded for all five configured languages:
+
+| Language | Generated RFQ-bearing pages |
+| --- | ---: |
+| English | 19 |
+| German | 12 |
+| Japanese | 12 |
+| French | 12 |
+| Spanish | 12 |
+| **Total** | **67** |
+
+The cumulative release checker inspected all 67 generated RFQ forms and
+reported:
+
+- 79 sitemap URLs;
+- 13 required routes;
+- 6 representative RFQ routes;
+- 67 generated RFQ forms;
+- 5 confirmation routes;
+- 0 errors;
+- 0 warnings;
+- `STATUS: PASS`.
+
+That pass means every generated RFQ form contained the attachment instruction
+marker and none contained a file input or `attachment` field. It also means the
+six representative forms retained the configured Formspree endpoint, POST and
+multipart contract, required fields, source/language fields and localized
+confirmation URLs.
+
+The other GitHub Actions audit results were:
+
+- schema: 144 files, 0 issues;
+- multilingual SEO: 107 files, 0 issues, 514 hreflang tags;
+- growth audit: 107 routes, 485 JSON-LD blocks, 0 warnings;
+- canonical check: 144 canonical tags found.
+
+The workflow's shell-based hreflang summary reported 182 matching lines and no
+quoted `x-default` match. The dedicated SEO checker reported 514 hreflang tags
+and 0 issues, so the shell summary is a counting/quotation limitation rather
+than an RFQ regression. The expected English-versus-translation page-count
+warning remains.
+
+## Remaining verification gap
+
+The pull-request workflow skips its Pages artifact upload, and the run exposes
+no downloadable artifact or preview URL. Responsive browser screenshots at
+390px and desktop width therefore could not be captured against the CI output
+without changing CI or bypassing host policy.
+
+Static inspection confirms the note is inserted inside the existing form
+container, uses the unchanged responsive form layout, has conservative padding,
+and permits the email link to wrap with `overflow-wrap: anywhere`. This is not a
+substitute for a browser screenshot.
+
+No live RFQ or email was submitted.
