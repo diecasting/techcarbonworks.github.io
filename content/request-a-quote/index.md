@@ -10,8 +10,8 @@ sections:
   - rfq
 schema:
   faq:
-    - question: "What files should I attach to an RFQ?"
-      answer: "Please share your available drawings, CAD files, or other relevant technical references. We will review the information provided and confirm the next steps if additional details are needed. A clear drawing lets our engineers return an accurate quotation faster."
+    - question: "What files should I prepare for an RFQ?"
+      answer: "Submit the RFQ first, then email drawings, CAD files or other technical documents separately to hank@techcarbonworks.com. Include your company name and project details so the files can be matched to your inquiry."
     - question: "Is there a minimum order quantity?"
       answer: "Please include your expected order quantity and production requirements. We will review the project scope and discuss a suitable manufacturing approach."
     - question: "How fast do you respond to a quote request?"
@@ -32,7 +32,7 @@ The fastest route is our [carbon fiber quote form](#rfq) below. Reading the sect
 
 Our quotation path follows four stages, the same staged discipline described on our [carbon fiber manufacturing services](/carbon-fiber-manufacturing-services/) page:
 
-1. **Submit your RFQ** — share drawings, target volume, material preference and any critical requirements through the form.
+1. **Submit your RFQ** — use the form for project details, target volume, material preference and critical requirements.
 2. **Engineering review (DFM)** — our engineers check your CAD for draft, radii, inserts and datum strategy before any tooling investment, flagging risks early.
 3. **First-article and quotation** — where tooling is needed we validate the mold with a first-article, then return a transparent, itemized quotation with a milestone schedule.
 4. **Production** — once the tool is released we ramp into production under an agreed inspection plan.
@@ -54,7 +54,7 @@ A complete RFQ lets us quote accurately without follow-up rounds. Use this check
 
 ## Drawings and CAD files
 
-Please share your available drawings, CAD files, or other relevant technical references. We will review the information provided and confirm the next steps if additional details are needed. A PDF with critical dimensions, datum references, tolerances and finish callouts is helpful, and where a dimension is fit- or safety-critical, mark it clearly so we can plan the right machining or molding approach. Good drawings are the single biggest factor in a fast, accurate quote.
+Submit the RFQ first, then email your drawings, CAD files or other technical references separately to **hank@techcarbonworks.com**. Include your company name and project details in the email so we can match the files to the form submission. A PDF with critical dimensions, datum references, tolerances and finish callouts is helpful, and where a dimension is fit- or safety-critical, mark it clearly so we can plan the right machining or molding approach.
 
 ## Material requirements
 
@@ -90,7 +90,7 @@ This page explains *how to request* a quote. For capability detail, see [custom 
 
 ## Frequently asked questions
 
-**What files should I attach to an RFQ?** Please share your available drawings, CAD files, or other relevant technical references. We will review the information provided and confirm the next steps if additional details are needed. A clear drawing lets our engineers return an accurate quotation faster.
+**What files should I prepare for an RFQ?** Submit the RFQ first, then email drawings, CAD files or other technical documents separately to **hank@techcarbonworks.com**. Include your company name and project details so the files can be matched to your inquiry.
 
 **Is there a minimum order quantity?** Please include your expected order quantity and production requirements. We will review the project scope and discuss a suitable manufacturing approach.
 
@@ -102,6 +102,6 @@ This page explains *how to request* a quote. For capability detail, see [custom 
 
 ## Send your RFQ
 
-You can open the [request a quote form](#rfq) at any time. Include as many of the checklist items above as you can, attach your drawing, and our engineering team will return a clear, itemized quotation with a milestone schedule.
+You can open the [request a quote form](#rfq) at any time. Include as many of the checklist items above as you can. After submitting the form, email any drawings or technical documents separately with your company name and project details.
 
 Prefer email? Reach our team at **hank@techcarbonworks.com** with your drawings, volumes and performance requirements.

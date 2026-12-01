@@ -200,9 +200,9 @@ Include as much of the following as available:
 - inspection and documentation requirements;
 - target dates and shipping destination.
 
-Confidential files should follow an agreed project process. The online RFQ form
-accepts PDF, STEP, IGES and DXF files but is not a substitute for a
-project-specific confidentiality agreement.
+Confidential files should follow an agreed project process. Submit the RFQ
+first, then email PDF, STEP, IGES or DXF files separately. Include the company
+name and project details so the files can be matched to the inquiry.
 
 ## Frequently asked questions
 

@@ -14,8 +14,8 @@ sections:
   - rfq
 schema:
   faq:
-    - question: "Welche Dateien sollte ich an eine RFQ anhängen?"
-      answer: "Bitte teilen Sie Ihre vorhandenen Zeichnungen, CAD-Dateien oder andere relevanten technischen Referenzen mit. Wir prüfen die bereitgestellten Informationen und bestätigen die nächsten Schritte, falls weitere Details benötigt werden. Eine klare Zeichnung lässt unsere Ingenieure schneller ein genaues Angebot erstellen."
+    - question: "Welche Dateien sollte ich für eine RFQ vorbereiten?"
+      answer: "Senden Sie zuerst die RFQ und danach Zeichnungen, CAD-Dateien oder andere technische Unterlagen separat an hank@techcarbonworks.com. Geben Sie Firmennamen und Projektdetails an, damit die Dateien Ihrer Anfrage zugeordnet werden können."
     - question: "Gibt es eine Mindestbestellmenge?"
       answer: "Bitte geben Sie Ihre erwartete Bestellmenge und Produktionsanforderungen an. Wir prüfen den Projektumfang und besprechen einen geeigneten Fertigungsansatz."
     - question: "Wie schnell reagieren Sie auf eine Angebotsanfrage?"
@@ -36,7 +36,7 @@ Der schnellste Weg führt über unser [Carbonfaser-Angebotsformular](#rfq) weite
 
 Unser Angebotsweg folgt vier Stufen — derselben gestaffelten Disziplin, die auf unserer Seite [Carbonfaser-Fertigungsdienstleistungen](/carbon-fiber-manufacturing-services/) beschrieben ist:
 
-1. **RFQ senden** — teilen Sie Zeichnungen, Zielstückzahl, Materialwunsch und kritische Anforderungen über das Formular mit.
+1. **RFQ senden** — nutzen Sie das Formular für Projektanforderungen, Zielstückzahl, Materialwunsch und kritische Anforderungen.
 2. **Engineering-Prüfung (DFM)** — unsere Ingenieure prüfen Ihr CAD auf Entformungsschräge, Radien, Einlegeteile und Bezugsstrategie, bevor Geld in Werkzeuge fließt, und melden Risiken früh.
 3. **Erstmuster und Angebot** — wo Werkzeuge nötig sind, validieren wir die Form mit einem Erstmuster und erstellen dann ein transparentes, positionsgenaues Angebot mit Meilensteinplan.
 4. **Produktion** — sobald das Werkzeug freigegeben ist, fahren wir unter einem vereinbarten Prüfplan in die Produktion hoch.
@@ -58,7 +58,7 @@ Eine vollständige RFQ ermöglicht ein genaues Angebot ohne Nachfragerunden. Nut
 
 ## Zeichnungen und CAD-Dateien
 
-Bitte teilen Sie Ihre vorhandenen Zeichnungen, CAD-Dateien oder anderen relevanten technischen Referenzen mit. Wir prüfen die bereitgestellten Informationen und bestätigen die nächsten Schritte, falls weitere Details benötigt werden. Ein PDF mit kritischen Maßen, Bezugsangaben, Toleranzen und Oberflächenhinweisen ist hilfreich; wo ein Maß passungs- oder sicherheitskritisch ist, markieren Sie es deutlich, damit wir den richtigen Bearbeitungs- oder Formansatz planen können. Gute Zeichnungen sind der größte Einzelfaktor für ein schnelles, genaues Angebot.
+Senden Sie zuerst die RFQ und danach Ihre Zeichnungen, CAD-Dateien oder anderen technischen Referenzen separat an **hank@techcarbonworks.com**. Geben Sie Firmennamen und Projektdetails in der E-Mail an, damit wir die Dateien der Formularanfrage zuordnen können. Ein PDF mit kritischen Maßen, Bezugsangaben, Toleranzen und Oberflächenhinweisen ist hilfreich; wo ein Maß passungs- oder sicherheitskritisch ist, markieren Sie es deutlich, damit wir den richtigen Bearbeitungs- oder Formansatz planen können.
 
 ## Materialanforderungen
 
@@ -94,7 +94,7 @@ Diese Seite erklärt, *wie man* ein Angebot anfordert. Für Fähigkeitsdetails s
 
 ## Häufig gestellte Fragen
 
-**Welche Dateien sollte ich an eine RFQ anhängen?** Bitte teilen Sie Ihre vorhandenen Zeichnungen, CAD-Dateien oder andere relevanten technischen Referenzen mit. Wir prüfen die bereitgestellten Informationen und bestätigen die nächsten Schritte, falls weitere Details benötigt werden. Eine klare Zeichnung lässt unsere Ingenieure schneller ein genaues Angebot erstellen.
+**Welche Dateien sollte ich für eine RFQ vorbereiten?** Senden Sie zuerst die RFQ und danach Zeichnungen, CAD-Dateien oder andere technische Unterlagen separat an **hank@techcarbonworks.com**. Geben Sie Firmennamen und Projektdetails an, damit die Dateien Ihrer Anfrage zugeordnet werden können.
 
 **Gibt es eine Mindestbestellmenge?** Bitte geben Sie Ihre erwartete Bestellmenge und Produktionsanforderungen an. Wir prüfen den Projektumfang und besprechen einen geeigneten Fertigungsansatz.
 
@@ -106,6 +106,6 @@ Diese Seite erklärt, *wie man* ein Angebot anfordert. Für Fähigkeitsdetails s
 
 ## Senden Sie Ihre RFQ
 
-Sie können das [Angebotsformular](#rfq) jederzeit öffnen. Fügen Sie so viele der obigen Checkliste-Punkte wie möglich hinzu, hängen Sie Ihre Zeichnung an, und unser Engineering-Team wird ein klares, positionsgenaues Angebot mit Meilensteinplan zurückgeben.
+Sie können das [Angebotsformular](#rfq) jederzeit öffnen. Fügen Sie so viele der obigen Checkliste-Punkte wie möglich hinzu. Senden Sie Zeichnungen oder technische Unterlagen anschließend separat per E-Mail mit Firmennamen und Projektdetails.
 
 Lieber per E-Mail? Erreichen Sie unser Team unter **hank@techcarbonworks.com** mit Ihren Zeichnungen, Stückzahlen und Leistungsanforderungen.

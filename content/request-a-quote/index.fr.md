@@ -14,8 +14,8 @@ sections:
   - rfq
 schema:
   faq:
-    - question: "Quels fichiers dois-je joindre à une RFQ ?"
-      answer: "Veuillez partager vos plans, fichiers CAO ou autres références techniques disponibles. Nous examinerons les informations fournies et confirmerons les prochaines étapes si des détails supplémentaires sont nécessaires. Un plan clair permet à nos ingénieurs de renvoyer un devis précis plus rapidement."
+    - question: "Quels fichiers dois-je préparer pour une RFQ ?"
+      answer: "Envoyez d'abord la demande de devis, puis transmettez séparément les plans, fichiers CAO ou autres documents techniques à hank@techcarbonworks.com. Indiquez le nom de votre entreprise et les détails du projet afin que les fichiers soient associés à votre demande."
     - question: "Existe-t-il une quantité minimale de commande ?"
       answer: "Veuillez indiquer votre quantité de commande prévue et vos exigences de production. Nous examinerons la portée du projet et discuterons d'une approche de fabrication adaptée."
     - question: "Quelle est votre rapidité de réponse à une demande de devis ?"
@@ -36,7 +36,7 @@ La voie la plus rapide passe par notre [formulaire de devis fibre de carbone](#r
 
 Notre processus de devis suit quatre étapes, la même discipline échelonnée décrite sur notre page [services de fabrication de fibres de carbone](/carbon-fiber-manufacturing-services/) :
 
-1. **Envoyer votre RFQ** — partagez plans, volume cible, préférence de matériau et exigences critiques via le formulaire.
+1. **Envoyer votre RFQ** — utilisez le formulaire pour les exigences du projet, le volume cible, la préférence de matériau et les exigences critiques.
 2. **Revue ingénierie (DFM)** — nos ingénieurs vérifient votre CAO pour les dépouilles, rayons, inserts et stratégie de référence avant tout investissement d'outillage, signalant les risques tôt.
 3. **Premier article et devis** — lorsque l'outillage est nécessaire, nous validons le moule par un premier article, puis renvoyons un devis transparent et détaillé avec un planning par jalons.
 4. **Production** — une fois le moule libéré, nous montons en production sous un plan d'inspection convenu.
@@ -58,7 +58,7 @@ Une RFQ complète nous permet d'établir un devis précis sans aller-retours. Ut
 
 ## Plans et fichiers CAO
 
-Veuillez partager vos plans, fichiers CAO ou autres références techniques disponibles. Nous examinerons les informations fournies et confirmerons les prochaines étapes si des détails supplémentaires sont nécessaires. Un PDF avec les cotes critiques, les références de base, les tolérances et les indications de finition est utile, et lorsqu'une cote est critique pour l'assemblage ou la sécurité, marquez-la clairement afin que nous puissions planifier la bonne approche d'usinage ou de moulage. De bons plans sont le plus grand facteur d'un devis rapide et précis.
+Envoyez d'abord la demande de devis, puis transmettez séparément vos plans, fichiers CAO ou autres références techniques à **hank@techcarbonworks.com**. Indiquez le nom de votre entreprise et les détails du projet dans l'e-mail afin que nous puissions associer les fichiers au formulaire. Un PDF avec les cotes critiques, les références de base, les tolérances et les indications de finition est utile, et lorsqu'une cote est critique pour l'assemblage ou la sécurité, marquez-la clairement afin que nous puissions planifier la bonne approche d'usinage ou de moulage.
 
 ## Exigences matériau
 
@@ -94,7 +94,7 @@ Cette page explique *comment* demander un devis. Pour le détail des capacités,
 
 ## Foire aux questions
 
-**Quels fichiers dois-je joindre à une RFQ ?** Veuillez partager vos plans, fichiers CAO ou autres références techniques disponibles. Nous examinerons les informations fournies et confirmerons les prochaines étapes si des détails supplémentaires sont nécessaires. Un plan clair permet à nos ingénieurs de renvoyer un devis précis plus rapidement.
+**Quels fichiers dois-je préparer pour une RFQ ?** Envoyez d'abord la demande de devis, puis transmettez séparément les plans, fichiers CAO ou autres documents techniques à **hank@techcarbonworks.com**. Indiquez le nom de votre entreprise et les détails du projet afin que les fichiers soient associés à votre demande.
 
 **Existe-t-il une quantité minimale de commande ?** Veuillez indiquer votre quantité de commande prévue et vos exigences de production. Nous examinerons la portée du projet et discuterons d'une approche de fabrication adaptée.
 
@@ -106,6 +106,6 @@ Cette page explique *comment* demander un devis. Pour le détail des capacités,
 
 ## Envoyez votre RFQ
 
-Vous pouvez ouvrir le [formulaire de demande de devis](#rfq) à tout moment. Incluez autant d'éléments de la liste de contrôle ci-dessus que possible, joignez votre plan, et notre équipe ingénierie renverra un devis clair et détaillé avec un planning par jalons.
+Vous pouvez ouvrir le [formulaire de demande de devis](#rfq) à tout moment. Incluez autant d'éléments de la liste de contrôle ci-dessus que possible. Après l'envoi, transmettez séparément les plans ou documents techniques avec le nom de votre entreprise et les détails du projet.
 
 Préférez le courriel ? Joignez notre équipe à **hank@techcarbonworks.com** avec vos plans, volumes et exigences de performance.

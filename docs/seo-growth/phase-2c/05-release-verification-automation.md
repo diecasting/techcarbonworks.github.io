@@ -20,13 +20,15 @@ Phase 2C does not duplicate those checks.
 - required commercial routes exist;
 - required commercial URLs are in sitemaps;
 - required pages are indexable;
-- every expected RFQ route contains one form;
+- six representative RFQ routes each contain one form;
 - Formspree action is recognized;
 - multipart encoding is present;
 - required attribution and contact fields exist;
 - name, company, email and project details remain required;
 - localized `_next` confirmation URLs are correct;
-- attachment accepts PDF, STEP, IGES and DXF;
+- no file-upload input or attachment field remains;
+- every RFQ form includes the localized email-attachments notice;
+- every generated RFQ form is discovered and checked;
 - confirmation pages exist and remain noindex;
 - confirmation pages are excluded from sitemaps;
 - the evidence page remains noindex and excluded from sitemaps;
@@ -46,6 +48,7 @@ Expected summary:
 - 79 sitemap URLs;
 - 13 required routes;
 - 6 RFQ routes;
+- 67 generated RFQ forms;
 - 5 confirmation routes;
 - 0 errors;
 - 0 warnings;

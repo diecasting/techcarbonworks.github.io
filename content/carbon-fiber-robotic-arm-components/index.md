@@ -195,8 +195,9 @@ the form below.
 - target prototype and production timing.
 
 Do not send confidential drawings without an agreed commercial and
-confidentiality process. The online form supports PDF, STEP, IGES and DXF file
-types but does not replace a project-specific confidentiality agreement.
+confidentiality process. Submit the project details through the quote form
+first, then email PDF, STEP, IGES or DXF files separately. Include the company
+name and project details so the files can be matched to the inquiry.
 
 ## Frequently asked questions
 

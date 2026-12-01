@@ -102,8 +102,11 @@ other = "Detalles del proyecto *"
 [projectDetailsPlaceholder]
 other = "Describa los requisitos, dimensiones, tolerancias de su proyecto, etc."
 
-[attachmentLabel]
-other = "Adjunto (opcional)"
+[attachmentInstructionsBefore]
+other = "Envíe primero la solicitud. Después, envíe los planos, archivos CAD y documentos técnicos por separado a"
+
+[attachmentInstructionsAfter]
+other = "Incluya el nombre de su empresa y los detalles del proyecto para que podamos relacionar los archivos con su solicitud."
 
 [honeypotLabel]
 other = "Por favor, deje este campo vacío"
