@@ -24,7 +24,9 @@ does not claim competitor traffic, conversion, backlinks or keyword ownership.
 - Has five-language commercial coverage.
 - Uses visible FAQs and structured data.
 - Has dedicated UAV, robotics, aerospace and motorsport pages.
-- Has a direct RFQ path with file upload and source-page attribution.
+- Has a direct RFQ path with source-page attribution; technical files are now
+  requested by follow-up email because the current Formspree plan does not
+  support form uploads.
 
 ## Competitive gaps
 

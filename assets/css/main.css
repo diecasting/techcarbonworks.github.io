@@ -241,6 +241,8 @@ img { max-width: 100%; height: auto; display: block; }
 .form-group label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 0.875rem; color: var(--ink); }
 .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 11px 13px; border: 1px solid var(--line); border-radius: 6px; font-size: 1rem; font-family: inherit; }
 .form-group input:focus, .form-group textarea:focus { border-color: var(--carbon); outline: none; }
+.form-note { margin: 0 0 18px; padding: 14px 16px; border-left: 3px solid var(--gold); background: #f8f3e9; color: var(--ink); line-height: 1.65; }
+.form-note a { overflow-wrap: anywhere; }
 .btn-submit { width: 100%; margin-top: 10px; }
 
 /* --- List Page --- */

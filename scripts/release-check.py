@@ -91,9 +91,12 @@ class ReleaseParser(HTMLParser):
                 "action": attr.get("action", ""),
                 "enctype": attr.get("enctype", ""),
                 "inputs": [],
+                "has_attachment_notice": False,
             }
         elif tag in {"input", "textarea"} and self._form is not None:
             self._form["inputs"].append(attr)
+        elif self._form is not None and "rfq-attachment-note" in attr.get("class", "").split():
+            self._form["has_attachment_notice"] = True
 
     def handle_endtag(self, tag):
         if tag == "form" and self._form is not None:
@@ -176,7 +179,7 @@ def check(repo_root: Path, public_dir: Path) -> dict:
             add("error", "rfq", f"{route} form is missing multipart encoding")
 
         by_name = {item.get("name", ""): item for item in form["inputs"]}
-        for required in ("_next", "_language", "source_page", "name", "company", "email", "project_details", "attachment"):
+        for required in ("_next", "_language", "source_page", "name", "company", "email", "project_details"):
             if required not in by_name:
                 add("error", "rfq", f"{route} form is missing field {required}")
         for required in ("name", "company", "email", "project_details"):
@@ -184,11 +187,10 @@ def check(repo_root: Path, public_dir: Path) -> dict:
                 add("error", "rfq", f"{route} field {required} is not required")
         if "_next" in by_name and not by_name["_next"].get("value", "").endswith("/thank-you/"):
             add("error", "rfq", f"{route} form has an invalid localized confirmation URL")
-        if "attachment" in by_name:
-            accepted = by_name["attachment"].get("accept", "")
-            for extension in (".pdf", ".step", ".iges", ".dxf"):
-                if extension not in accepted:
-                    add("error", "rfq", f"{route} attachment field does not accept {extension}")
+        if not form["has_attachment_notice"]:
+            add("error", "rfq", f"{route} is missing the email-attachments notice")
+        if "attachment" in by_name or any(item.get("type") == "file" for item in form["inputs"]):
+            add("error", "rfq", f"{route} still contains a file-upload control")
 
     for route, rel_path in CONFIRMATION_ROUTES.items():
         page_path = public_dir / rel_path
@@ -220,10 +222,29 @@ def check(repo_root: Path, public_dir: Path) -> dict:
     except Exception as exc:
         add("error", "analytics", f"Could not validate analytics configuration: {exc}")
 
+    rfq_forms_discovered = 0
     for html_file in public_dir.rglob("*.html"):
         content = html_file.read_text(encoding="utf-8", errors="replace")
         if "analytics-events" in content or "__TCW_ANALYTICS__" in content:
             add("error", "analytics", f"Staged analytics loaded while disabled: {html_file.relative_to(public_dir)}")
+        page = parse_page(html_file)
+        for form in page.forms:
+            rfq_forms_discovered += 1
+            if not form["has_attachment_notice"]:
+                add(
+                    "error",
+                    "rfq",
+                    f"RFQ form lacks attachment instructions: {html_file.relative_to(public_dir)}",
+                )
+            if any(
+                item.get("name") == "attachment" or item.get("type") == "file"
+                for item in form["inputs"]
+            ):
+                add(
+                    "error",
+                    "rfq",
+                    f"RFQ form still contains a file upload: {html_file.relative_to(public_dir)}",
+                )
 
     for forbidden in ("/tags/", "/categories/", "/thank-you/", EVIDENCE_ROUTE):
         candidates = [url for url in urls if forbidden in url]
@@ -248,6 +269,7 @@ def check(repo_root: Path, public_dir: Path) -> dict:
         "sitemap_urls": len(urls),
         "required_routes": len(REQUIRED_INDEXABLE),
         "rfq_routes": len(RFQ_ROUTES),
+        "rfq_forms_discovered": rfq_forms_discovered,
         "confirmation_routes": len(CONFIRMATION_ROUTES),
         "errors": sum(f.severity == "error" for f in findings),
         "warnings": sum(f.severity == "warning" for f in findings),
@@ -276,6 +298,7 @@ def main():
     print(f"Sitemap URLs:       {report['sitemap_urls']}")
     print(f"Required routes:    {report['required_routes']}")
     print(f"RFQ routes:         {report['rfq_routes']}")
+    print(f"RFQ forms:          {report['rfq_forms_discovered']}")
     print(f"Confirmation pages: {report['confirmation_routes']}")
     print(f"Errors:             {report['errors']}")
     print(f"Warnings:           {report['warnings']}")

@@ -14,8 +14,8 @@ sections:
   - rfq
 schema:
   faq:
-    - question: "¿Qué archivos debo adjuntar a una RFQ?"
-      answer: "Comparta sus planos, archivos CAD u otras referencias técnicas disponibles. Revisaremos la información proporcionada y confirmaremos los siguientes pasos si se necesitan más detalles. Un plano claro permite a nuestros ingenieros devolver una cotización precisa más rápido."
+    - question: "¿Qué archivos debo preparar para una RFQ?"
+      answer: "Envíe primero la solicitud y después mande los planos, archivos CAD u otros documentos técnicos por separado a hank@techcarbonworks.com. Incluya el nombre de su empresa y los detalles del proyecto para que los archivos se relacionen con su consulta."
     - question: "¿Existe una cantidad mínima de pedido?"
       answer: "Incluya su cantidad de pedido esperada y sus requisitos de producción. Revisaremos el alcance del proyecto y conversaremos sobre un enfoque de fabricación adecuado."
     - question: "¿Qué tan rápido responden a una solicitud de cotización?"
@@ -36,7 +36,7 @@ La vía más rápida es nuestro [formulario de cotización de fibra de carbono](
 
 Nuestra ruta de cotización sigue cuatro etapas, la misma disciplina por etapas descrita en nuestra página de [servicios de fabricación de fibra de carbono](/carbon-fiber-manufacturing-services/):
 
-1. **Enviar su RFQ** — comparta planos, volumen objetivo, preferencia de material y cualquier requisito crítico a través del formulario.
+1. **Enviar su RFQ** — use el formulario para los requisitos del proyecto, el volumen objetivo, la preferencia de material y los requisitos críticos.
 2. **Revisión de ingeniería (DFM)** — nuestros ingenieros verifican su CAD en busca de ángulos de salida, radios, insertos y estrategia de referencias antes de cualquier inversión en herramental, señalando riesgos temprano.
 3. **Primera pieza y cotización** — cuando se requiere herramental, validamos el molde con una primera pieza y luego devolvemos una cotización transparente y detallada con un cronograma de hitos.
 4. **Producción** — una vez liberado el molde, pasamos a producción bajo un plan de inspección acordado.
@@ -58,7 +58,7 @@ Una RFQ completa nos permite cotizar con precisión sin rondas de seguimiento. U
 
 ## Planos y archivos CAD
 
-Comparta sus planos, archivos CAD u otras referencias técnicas disponibles. Revisaremos la información proporcionada y confirmaremos los siguientes pasos si se necesitan más detalles. Un PDF con dimensiones críticas, referencias, tolerancias e indicaciones de acabado es útil, y cuando una dimensión es crítica para el ajuste o la seguridad, márquela claramente para que podamos planificar el enfoque de mecanizado o moldeo adecuado. Los buenos planos son el factor individual más grande para una cotización rápida y precisa.
+Envíe primero la solicitud y después mande sus planos, archivos CAD u otras referencias técnicas por separado a **hank@techcarbonworks.com**. Incluya el nombre de su empresa y los detalles del proyecto en el correo para que podamos relacionar los archivos con el formulario. Un PDF con dimensiones críticas, referencias, tolerancias e indicaciones de acabado es útil, y cuando una dimensión es crítica para el ajuste o la seguridad, márquela claramente para que podamos planificar el enfoque de mecanizado o moldeo adecuado.
 
 ## Requisitos de material
 
@@ -94,7 +94,7 @@ Esta página explica *cómo solicitar* una cotización. Para el detalle de capac
 
 ## Preguntas frecuentes
 
-**¿Qué archivos debo adjuntar a una RFQ?** Comparta sus planos, archivos CAD u otras referencias técnicas disponibles. Revisaremos la información proporcionada y confirmaremos los siguientes pasos si se necesitan más detalles. Un plano claro permite a nuestros ingenieros devolver una cotización precisa más rápido.
+**¿Qué archivos debo preparar para una RFQ?** Envíe primero la solicitud y después mande los planos, archivos CAD u otros documentos técnicos por separado a **hank@techcarbonworks.com**. Incluya el nombre de su empresa y los detalles del proyecto para que los archivos se relacionen con su consulta.
 
 **¿Existe una cantidad mínima de pedido?** Incluya su cantidad de pedido esperada y sus requisitos de producción. Revisaremos el alcance del proyecto y conversaremos sobre un enfoque de fabricación adecuado.
 
@@ -106,6 +106,6 @@ Esta página explica *cómo solicitar* una cotización. Para el detalle de capac
 
 ## Envíe su RFQ
 
-Puede abrir el [formulario de solicitud de cotización](#rfq) en cualquier momento. Incluya tantos elementos de la lista de verificación anterior como pueda, adjunte su plano y nuestro equipo de ingeniería devolverá una cotización clara y detallada con un cronograma de hitos.
+Puede abrir el [formulario de solicitud de cotización](#rfq) en cualquier momento. Incluya tantos elementos de la lista de verificación anterior como pueda. Después de enviarlo, mande los planos o documentos técnicos por separado con el nombre de su empresa y los detalles del proyecto.
 
 ¿Prefiere el correo electrónico? Contacte a nuestro equipo en **hank@techcarbonworks.com** con sus planos, volúmenes y requisitos de rendimiento.

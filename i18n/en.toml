@@ -103,8 +103,11 @@ other = "Project Details *"
 [projectDetailsPlaceholder]
 other = "Describe your project requirements, dimensions, tolerances, etc."
 
-[attachmentLabel]
-other = "Attachment (optional)"
+[attachmentInstructionsBefore]
+other = "Submit the RFQ first. Then email drawings, CAD files and technical documents separately to"
+
+[attachmentInstructionsAfter]
+other = "Include your company name and project details so we can match the files to your request."
 
 [honeypotLabel]
 other = "Please leave this field empty"

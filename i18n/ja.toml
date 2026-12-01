@@ -102,8 +102,11 @@ other = "プロジェクト詳細 *"
 [projectDetailsPlaceholder]
 other = "プロジェクトの要件、寸法、公差などをご記入ください。"
 
-[attachmentLabel]
-other = "添付ファイル（任意）"
+[attachmentInstructionsBefore]
+other = "先に見積依頼を送信してください。その後、図面、CADファイル、技術資料を次のメールアドレス宛てに個別にお送りください："
+
+[attachmentInstructionsAfter]
+other = "企業名とプロジェクト詳細を記載し、資料を依頼内容と照合できるようにしてください。"
 
 [honeypotLabel]
 other = "このフィールドは空のままにしてください"

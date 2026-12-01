@@ -29,7 +29,8 @@ AI citations.
   fields from Phase 1.
 - The DFM page passes its own path as `source_page`.
 - New blog forms pass their article paths through the shortcode.
-- The form still accepts PDF, STEP, IGES and DXF files.
+- The form no longer accepts uploads; customers submit the RFQ first and email
+  PDF, STEP, IGES or DXF files separately.
 - New pages include confidentiality and file-review context.
 - Browser checks must confirm the form and CTA render; no external submission is
   permitted.

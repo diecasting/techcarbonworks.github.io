@@ -38,7 +38,7 @@ Do not infer conversion improvement from these code changes. Instrument:
 
 1. RFQ page view.
 2. First form interaction.
-3. Drawing upload.
+3. Attachment email handoff, outside the form.
 4. Submit click.
 5. Successful confirmation-page view.
 6. Sales-qualified inquiry event.
@@ -55,6 +55,6 @@ the CRM record.
 | Add process/industry selector | The seller gets intent context without extra typing | Qualification completeness |
 | Test “Talk to an engineer” secondary CTA | Some buyers are not ready for a formal RFQ | RFQ-start rate |
 | Add sample RFQ checklist near the form | Complete submissions reduce follow-up cycles | Completion and quote turnaround |
-| Add NDA/confidentiality option | Sensitive aerospace and robotics buyers may hesitate to upload CAD | Attachment rate |
+| Add NDA/confidentiality option | Sensitive aerospace and robotics buyers may hesitate to email CAD | Follow-up attachment rate where measurable |
 
 External form submissions were not performed during this audit.

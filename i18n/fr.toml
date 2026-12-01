@@ -102,8 +102,11 @@ other = "Détails du projet *"
 [projectDetailsPlaceholder]
 other = "Décrivez les exigences, dimensions, tolérances de votre projet, etc."
 
-[attachmentLabel]
-other = "Pièce jointe (optionnel)"
+[attachmentInstructionsBefore]
+other = "Envoyez d'abord la demande de devis. Transmettez ensuite les plans, fichiers CAO et documents techniques séparément à"
+
+[attachmentInstructionsAfter]
+other = "Indiquez le nom de votre entreprise et les détails du projet afin que nous puissions associer les fichiers à votre demande."
 
 [honeypotLabel]
 other = "Veuillez laisser ce champ vide"
