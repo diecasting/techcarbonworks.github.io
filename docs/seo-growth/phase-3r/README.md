@@ -240,6 +240,8 @@ rather than another immediate content expansion.
 
 ### Query classification
 
+The following broad grouping is a heuristic review of the raw query strings:
+
 - Commercial or supplier-selection intent: 301 rows, 4,315 impressions.
 - Explicit informational intent: 66 rows, 538 impressions.
 - Ambiguous or context-dependent intent: 498 rows, 4,427 impressions.
