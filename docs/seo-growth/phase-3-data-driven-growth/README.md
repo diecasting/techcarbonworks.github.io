@@ -11,6 +11,11 @@ external account change was performed.
 
 ## 1. Data availability and validation
 
+> Phase 3R update: the raw CSV was supplied after the original Phase 3
+> implementation. The statements below record the evidence available during
+> implementation. The reconciled raw-data findings are documented in
+> [`../phase-3r/README.md`](../phase-3r/README.md).
+
 ### Received evidence
 
 The task supplied an aggregate summary for an undated three-month Query + Page
