@@ -1,5 +1,6 @@
 ---
-title: "Carbon Fiber Finishing & Coating Services"
+title: "Carbon Fiber Surface Finishing & Coating Services"
+lastmod: 2026-12-02
 layout: "landing"
 translationKey: "carbon-fiber-surface-finishing-coating-service"
 hero_image: "/images/carbon-fiber-coating-spray-booth.webp"
@@ -16,6 +17,10 @@ sections:
   - faq
   - rfq
 schema:
+  mentions:
+    - url: "https://techcarbonworks.com/blog/carbon-fiber-surface-finishes/"
+    - url: "https://techcarbonworks.com/custom-carbon-fiber-parts-manufacturer/"
+    - url: "https://techcarbonworks.com/carbon-fiber-prototyping-services/"
   faq:
     - question: "What carbon fiber surface finishes do you offer?"
       answer: "We offer clear-coated woven twill and plain weave, matte and satin low-gloss finishes, and fully painted surfaces, plus UV-stable protective clear coats. The right finish is chosen with your appearance, protection, and application needs in mind."
@@ -27,9 +32,11 @@ schema:
       answer: "Finishes are inspected against the agreed defect class. Class A show surfaces are checked for pinholes, orange peel, and coating uniformity, while hidden or structural surfaces are judged on integrity rather than appearance. Results are recorded in the build and inspection documentation."
 ---
 
-## Carbon Fiber Surface Finishing Services
+## Carbon Fiber Surface Finishing at a Glance
 
 **Carbon fiber surface finishing and coating services** turn a molded or machined composite part into a finished component that meets both appearance and protection requirements. The finish is a specification, not an afterthought: it affects UV stability, abrasion resistance, brand presentation, and cost. TechCarbonWorks finishes custom parts, prototypes, and production components as part of the same integrated workflow that molds and machines them, so the coating plan is set while the part is still in tooling rather than discovered after molding.
+
+If you are comparing finish types, gloss levels, UV protection or cosmetic defect classes before selecting a production route, start with the [carbon fiber surface finishes guide](/blog/carbon-fiber-surface-finishes/). This service page covers the production finishing workflow, specification inputs and quality controls.
 
 ![Orbital sanding a cured carbon fiber tube during surface preparation](/images/carbon-fiber-orbital-sanding-finish.webp "Carbon Fiber Orbital Sanding")
 

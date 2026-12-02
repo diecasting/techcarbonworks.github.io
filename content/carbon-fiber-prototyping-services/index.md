@@ -1,5 +1,6 @@
 ---
 title: "Carbon Fiber Prototyping & Rapid Tooling"
+lastmod: 2026-12-02
 layout: "landing"
 translationKey: "carbon-fiber-prototyping-services"
 hero_image: "/images/carbon-fiber-prototype-handling-inspection.webp"
@@ -18,6 +19,11 @@ sections:
   - faq
   - rfq
 schema:
+  mentions:
+    - url: "https://techcarbonworks.com/carbon-fiber-design-for-manufacturability/"
+    - url: "https://techcarbonworks.com/carbon-fiber-manufacturing-services/"
+    - url: "https://techcarbonworks.com/carbon-fiber-mold-making-service/"
+    - url: "https://techcarbonworks.com/blog/prepreg-vs-wet-layup/"
   faq:
     - question: "What is the typical lead time for a carbon fiber prototype?"
       answer: "Most prototype parts are delivered in 1 to 3 weeks depending on the route. Machined tooling board and wet layup prototypes can ship in about a week, while prepreg or autoclave-cured parts and 3D-printed or composite molds extend toward three weeks. We quote a firm schedule after reviewing your CAD."
@@ -32,9 +38,17 @@ schema:
     - question: "How many iteration cycles can we run in a prototyping program?"
       answer: "Iteration is expected and built into the program. With machined tooling board molds we often turn a revised part in 3 to 5 days per cycle, letting teams refine geometry and layup across several loops before committing to composite or metal production tooling."
 ---
-## Carbon Fiber Prototyping Services
+## What Carbon Fiber Prototyping Services Include
 
 **Carbon fiber prototyping services** let engineering and sourcing teams prove a design's form, fit, and structural behavior before committing to expensive production tooling. Because carbon fiber is a directional, layered material, a prototype that is merely "the right shape" can still fail in service if the layup, radii, and draft were wrong. Since 2013 TechCarbonWorks has helped customers in the United States, Europe, and Australia move from CAD to a credible composite prototype in as little as one to three weeks, using rapid tooling routes that keep cost low while preserving the lessons needed for production.
+
+**At a glance:** A useful prototype program should answer a defined engineering question, use a process that is representative enough for that decision, and leave behind data that can be carried into production. The scope can include:
+
+- DFM feedback on the CAD and proposed laminate;
+- a tooling recommendation matched to fit, cosmetic or structural validation;
+- prototype fabrication with the agreed material and cure route;
+- documented dimensions, fit checks or test support;
+- a plan for transferring the approved geometry and process into production.
 
 ![Carbon fiber prototype component with an integrally moulded mounting foot](/images/carbon-fiber-tube-molded-mounting-foot.webp "Prototype Carbon Fiber Component")
 
@@ -64,6 +78,9 @@ The speed and cost of a prototype are mostly set by the tooling choice. We offer
 The two dominant laminating methods each suit different prototype goals. **Wet layup** uses dry fabric impregnated by hand with resin, then vacuum-bagged and cured at room or mildly elevated temperature. It is the fastest and least expensive way to get a carbon part, but resin content varies and voids are harder to control. It is perfect for fit checks and non-critical structural mock-ups.
 
 **Prepreg** uses fabric pre-impregnated with a precise resin amount, stored cold and cured under heat with vacuum or autoclave pressure. The fiber fraction is controlled, voids are low, and mechanical properties approach production aerospace standards. Prepreg prototypes cost more and take longer but give trustworthy structural data. Many **carbon fiber prototyping services** programs start wet and move to prepreg once the geometry is settled.
+
+For a detailed production-process comparison, read the
+[prepreg vs wet layup guide](/blog/prepreg-vs-wet-layup/).
 
 ## Design-for-Composites Feedback (DFM)
 

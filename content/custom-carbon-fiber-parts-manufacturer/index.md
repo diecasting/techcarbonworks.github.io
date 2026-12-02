@@ -1,10 +1,11 @@
 ---
 title: "Custom Carbon Fiber Parts Manufacturer & OEM"
+lastmod: 2026-12-02
 layout: "landing"
 translationKey: "custom-carbon-fiber-parts-manufacturer"
 hero_image: "/images/custom-carbon-fiber-duct-metal-flanges.webp"
 image_alt: "Custom moulded carbon fiber duct with bonded aluminium mounting flanges"
-description: "Custom carbon fiber parts manufacturer in Huizhou since 2013: prepreg molding, CNC machining, ISO 9001 quality and full material traceability."
+description: "Custom carbon fiber parts manufacturer and build-to-print factory in Huizhou since 2013: prepreg molding, CNC machining, ISO 9001 quality and traceability."
 sections:
   - hero
   - capabilities
@@ -16,6 +17,11 @@ sections:
   - faq
   - rfq
 schema:
+  mentions:
+    - url: "https://techcarbonworks.com/carbon-fiber-manufacturing-services/"
+    - url: "https://techcarbonworks.com/carbon-fiber-design-for-manufacturability/"
+    - url: "https://techcarbonworks.com/carbon-fiber-mold-making-service/"
+    - url: "https://techcarbonworks.com/carbon-fiber-surface-finishing-coating-service/"
   faq:
     - question: "What does build-to-print mean for a custom carbon fiber part?"
       answer: "Build-to-print means we manufacture exactly to your CAD and drawing, holding the datums, tolerances and surface requirements you specify. We review the file for manufacturability first, then produce a first-article part for sign-off before running production. This protects fit and function on your assembly line and removes ambiguity about who owns the geometry."
@@ -32,9 +38,29 @@ schema:
 ---
 ## About TechCarbonWorks as a Custom Carbon Fiber Parts Manufacturer
 
-TechCarbonWorks is a **custom carbon fiber parts manufacturer** founded in 2013 in Huizhou, China, and our entire business is organized around one promise: we build carbon fiber components exactly to your engineering intent. We serve sourcing managers and design engineers across the United States, Europe and Australia who need lightweight, high-strength parts produced to print, to tolerance and to a reliable schedule. As a custom carbon fiber parts manufacturer, we do not sell catalog items; we manufacture what your drawings describe, whether that is a single prototype bracket or a recurring production run of thousands.
+TechCarbonWorks is a **custom carbon fiber parts manufacturer and build-to-print factory** founded in 2013 in Huizhou, China, and our entire business is organized around one promise: we build carbon fiber components exactly to your engineering intent. We serve sourcing managers and design engineers across the United States, Europe and Australia who need lightweight, high-strength parts produced to print, to tolerance and to a reliable schedule. As a custom carbon fiber factory, we do not sell catalog items; we manufacture what your drawings describe, whether that is a single prototype bracket or a recurring production run of thousands.
 
 What sets a true custom carbon fiber parts manufacturer apart from a reseller is ownership of the process. We run our own mold shop, prepreg layup clean room, autoclaves and CNC machining center, so the part you approve is the part we make. There is no silent hand-off to an unknown subcontractor, no mystery about which resin was used, and no gap between the quoted tolerance and the delivered dimension. That vertical integration is the foundation of the trust our worldwide customers place in us.
+
+## What a custom carbon fiber factory should provide
+
+For buyers comparing a custom carbon fiber factory with a broker or trading company, the useful evidence is the manufacturing path behind the quotation. The supplier should be able to show how the drawing will be reviewed, which process and material route fits the geometry and volume, how tooling will be controlled, and how critical features will be inspected.
+
+- **Engineering review before tooling:** use the
+  [carbon fiber DFM review](/carbon-fiber-design-for-manufacturability/)
+  to resolve draft, radii, inserts and datum issues while changes are inexpensive.
+- **Traceable process selection:** compare
+  [carbon fiber manufacturing services](/carbon-fiber-manufacturing-services/)
+  and ask why prepreg, hand layup, oven cure or autoclave cure fits the part.
+- **Controlled tooling:** confirm how the
+  [carbon fiber mold](/carbon-fiber-mold-making-service/)
+  will be built, validated and maintained for the expected production volume.
+- **Finishing as part of the specification:** define show surfaces, coating and
+  masking through the
+  [surface finishing service](/carbon-fiber-surface-finishing-coating-service/)
+  instead of treating appearance as an afterthought.
+- **Measured acceptance:** agree the datum scheme, first-article requirements and
+  production inspection plan before release.
 
 ## Build-To-Print Capabilities
 

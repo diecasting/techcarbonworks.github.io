@@ -1,6 +1,7 @@
 ---
 title: "Prepreg vs Wet Layup: Which Process Fits?"
 date: 2026-07-21
+lastmod: 2026-12-02
 draft: false
 description: "Compare prepreg and wet layup carbon fiber processes on fiber volume, voids, cure method, tooling cost and cosmetic quality with a decision matrix."
 aliases:
@@ -8,9 +9,16 @@ aliases:
 tags: ["carbon fiber manufacturing", "composite process", "production methods"]
 categories: ["Resources"]
 layout: "single"
+schema:
+  mentions:
+    - url: "https://techcarbonworks.com/carbon-fiber-manufacturing-services/"
+    - url: "https://techcarbonworks.com/carbon-fiber-prototyping-services/"
+    - url: "https://techcarbonworks.com/carbon-fiber-mold-making-service/"
 ---
 
 When a project moves from prototype to production, one of the first manufacturing questions is prepreg vs wet layup. Both produce carbon fiber reinforced polymer parts, but they differ profoundly in material preparation, cure method, achievable quality, and cost structure. At TechCarbonWorks we run both processes on the same factory floor, and the choice between them determines fiber volume fraction, void content, cosmetic finish, and ultimately whether a part meets its performance and budget targets. This article gives B2B buyers a clear framework for choosing.
+
+**Short answer:** Prepreg is normally the stronger choice when structural consistency, low void content and a clean cosmetic surface justify controlled tooling and a heated cure. Wet layup is often appropriate for low-volume, non-critical parts where low tooling cost and fast geometry changes matter more than repeatable fiber volume.
 
 ## What prepreg actually is
 

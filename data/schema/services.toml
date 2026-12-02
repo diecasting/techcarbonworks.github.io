@@ -70,8 +70,8 @@ sort_order = 9
 # --- Localized service names and descriptions ---
 
 [en.carbon-fiber-manufacturing-services]
-name = "Carbon Fiber Manufacturing Services"
-description = "Custom carbon fiber manufacturing services including carbon fiber prototyping, OEM production, prepreg molding, hand layup, vacuum bagging, autoclave curing and CNC machining, serving customers worldwide."
+name = "Carbon Fiber Parts Manufacturing & OEM Services"
+description = "Carbon fiber parts manufacturing services including prototyping, OEM production, prepreg molding, hand layup, vacuum bagging, autoclave curing and CNC machining for customers worldwide."
 
 [en.custom-carbon-fiber-parts-manufacturer]
 name = "Custom Carbon Fiber Parts Manufacturer"

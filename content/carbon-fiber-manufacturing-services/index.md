@@ -1,10 +1,11 @@
 ---
-title: "Carbon Fiber Manufacturing & Autoclave Services"
+title: "Carbon Fiber Parts Manufacturing & OEM Services"
+lastmod: 2026-12-02
 layout: "landing"
 translationKey: "carbon-fiber-manufacturing-services"
 hero_image: "/images/carbon-fiber-autoclave-curing-equipment.webp"
 image_alt: "Industrial autoclave used to cure carbon fiber prepreg laminates"
-description: "Carbon fiber manufacturing services: prepreg molding, autoclave curing, CNC machining and mold making for OEM programs from prototype to production."
+description: "Carbon fiber parts manufacturing services: prepreg molding, autoclave curing, CNC machining and tooling for OEM programs from prototype to production."
 sections:
   - hero
   - capabilities
@@ -16,6 +17,11 @@ sections:
   - faq
   - rfq
 schema:
+  mentions:
+    - url: "https://techcarbonworks.com/custom-carbon-fiber-parts-manufacturer/"
+    - url: "https://techcarbonworks.com/carbon-fiber-prototyping-services/"
+    - url: "https://techcarbonworks.com/carbon-fiber-mold-making-service/"
+    - url: "https://techcarbonworks.com/blog/carbon-fiber-material-selection-guide/"
   faq:
     - question: "What carbon fiber manufacturing services do you offer end to end?"
       answer: "We provide a complete in-house chain: engineering review, mold making, prepreg and hand layup, vacuum bagging, autoclave curing, 3-axis and 5-axis CNC machining, bonding, surface finishing and CMM inspection. Keeping every step under one roof protects tolerances, lead times and traceability for customers in the US, Europe and Australia."
@@ -30,9 +36,11 @@ schema:
     - question: "What documentation accompanies a production shipment?"
       answer: "Each shipment includes a material certificate, laminate build record, layup schedule and first-article or CMM inspection report. As an ISO 9001 certified carbon fiber manufacturing services supplier, we maintain lot traceability from frozen prepreg through finished, packaged parts."
 ---
-## About Our Carbon Fiber Manufacturing Services
+## About Our Carbon Fiber Parts Manufacturing Services
 
-TechCarbonWorks delivers integrated **carbon fiber manufacturing services** from our Huizhou, China facility, which we founded in 2013. We exist to solve a specific problem for engineering and sourcing teams in the United States, Europe and Australia: finding a supplier that can take a carbon fiber program from raw material to finished, inspected part without fragmenting the work across a chain of subcontractors. Our answer is vertical integration. We operate our own mold shop, prepreg layup clean room, autoclaves, CNC machining center and metrology room, so the carbon fiber manufacturing services we quote are the carbon fiber manufacturing services we actually perform.
+TechCarbonWorks delivers integrated **carbon fiber parts manufacturing services** from our Huizhou, China facility, which we founded in 2013. We exist to solve a specific problem for engineering and sourcing teams in the United States, Europe and Australia: finding a supplier that can take a carbon fiber program from raw material to finished, inspected part without fragmenting the work across a chain of subcontractors. Our answer is vertical integration. We operate our own mold shop, prepreg layup clean room, autoclaves, CNC machining center and metrology room, so the carbon fiber manufacturing services we quote are the services we actually perform.
+
+**At a glance:** Carbon fiber parts manufacturing combines laminate design and material selection, tooling, controlled layup and cure, post-cure machining, finishing and dimensional inspection. The right route depends on geometry, structural requirement, cosmetic class and production volume; final tolerances and documentation requirements are confirmed during quotation.
 
 For an engineer, the value of consolidated carbon fiber manufacturing services is risk reduction. Every time a part changes hands between vendors, there is a chance for miscommunication about datum, cure cycle or tolerance. By keeping layup, cure, machining and inspection in one plant, we hold a single chain of accountability. When a dimension is challenged, we can trace it to the mold, the layup batch and the machine program without blaming a third party.
 

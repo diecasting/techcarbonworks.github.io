@@ -1,14 +1,22 @@
 ---
 title: "How Carbon Fiber Parts Are Made"
 date: 2026-07-22
+lastmod: 2026-12-02
 draft: false
 description: "Walk through how carbon fiber parts are made: freezer storage, kitting, layup, vacuum bagging, autoclave cure, demold, CNC trim and inspection."
 tags: ["carbon fiber manufacturing", "production process", "composite fabrication"]
 categories: ["Resources"]
 layout: "single"
+schema:
+  mentions:
+    - url: "https://techcarbonworks.com/carbon-fiber-manufacturing-services/"
+    - url: "https://techcarbonworks.com/carbon-fiber-prototyping-services/"
+    - url: "https://techcarbonworks.com/cnc-machining-carbon-fiber-parts/"
 ---
 
 Understanding how carbon fiber parts are made helps B2B buyers set realistic lead times, budgets, and quality expectations. The journey from a rolled sheet of prepreg to a finished, inspected component is a tightly controlled sequence of material handling, hand craftsmanship, and precision machining. At TechCarbonWorks our Huizhou facility runs this workflow daily for aerospace, robotics, motorsport, and UAV clients. This article follows a part through every stage so you can spec, source, and plan with confidence.
+
+**In brief:** A typical prepreg carbon fiber part moves through material storage and kitting, ply layup, vacuum bagging, controlled cure, demolding, CNC trimming and dimensional inspection. Each gate controls a different failure mode, from expired resin and ply-orientation errors to voids, delamination and incorrect finished geometry.
 
 ![Technicians laying up carbon fiber components in the factory](/images/hero-carbon-fiber-manufacturing.webp "Layup and kitting in a controlled composite workshop")
 

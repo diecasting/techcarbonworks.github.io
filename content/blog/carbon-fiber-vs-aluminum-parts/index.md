@@ -1,14 +1,22 @@
 ---
 title: "Carbon Fiber vs Aluminum Parts: A Buyer's Guide"
 date: 2026-07-20
+lastmod: 2026-12-02
 draft: false
 description: "Compare carbon fiber vs aluminum parts on specific stiffness, fatigue, thermal expansion and cost per part across production volumes for B2B buyers."
 tags: ["carbon fiber manufacturing", "material selection", "lightweight engineering"]
 categories: ["Resources"]
 layout: "single"
+schema:
+  mentions:
+    - url: "https://techcarbonworks.com/custom-carbon-fiber-parts-manufacturer/"
+    - url: "https://techcarbonworks.com/carbon-fiber-manufacturing-services/"
+    - url: "https://techcarbonworks.com/cnc-machining-carbon-fiber-parts/"
 ---
 
 Choosing between carbon fiber and aluminum parts is one of the most consequential material decisions an engineering team makes during product development. The phrase "carbon fiber vs aluminum" does not have a single correct answer because the right choice depends on production volume, loading conditions, thermal environment, and tolerance requirements. At TechCarbonWorks we manufacture both custom carbon fiber components and the tooling that supports them, and we routinely help clients decide which material actually serves their application. This guide breaks the comparison down into the metrics that matter for real production programs rather than marketing slogans.
+
+**Short answer:** Carbon fiber is usually preferred when low mass, directional stiffness, fatigue resistance or thermal dimensional stability are the governing requirements. Aluminum is usually preferred for low-volume parts without tooling, multi-axial or impact-dominated loads, high-temperature service, simple machining economics, or applications where isotropic behavior reduces design risk.
 
 ![Carbon fiber duct with bonded aluminium mounting flanges joining both materials](/images/custom-carbon-fiber-duct-metal-flanges.webp "Carbon fiber bonded to aluminium flanges")
 
