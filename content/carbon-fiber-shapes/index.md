@@ -1,10 +1,12 @@
 ---
 title: "Custom Carbon Fiber Shapes, Tubes & Profiles"
+seo_title: "Custom Carbon Fiber Shapes & Profiles"
 layout: "landing"
 translationKey: "carbon-fiber-shapes"
 hero_image: "/images/carbon-fiber-shapes-hub-hero.webp"
 image_alt: "Machined carbon fiber tubes, plates and custom profiles showing typical carbon fiber shapes"
 description: "Custom carbon fiber shapes and profiles built to drawing: tubes, sheets, plates and bespoke sections with molding, CNC trimming and inspection."
+seo_description: "Custom carbon fiber shapes built to drawing: tubes, plates, bars and bespoke profiles with molding, CNC trimming and inspection."
 sections:
   - hero
   - capabilities

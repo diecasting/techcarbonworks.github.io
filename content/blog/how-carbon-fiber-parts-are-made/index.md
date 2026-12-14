@@ -79,7 +79,7 @@ A disciplined, repeatable manufacturing sequence is what turns carbon fiber from
 
 ## Environmental controls in the layup area
 
-Laminate quality depends on the room as much as the material. Temperature and humidity are controlled because prepreg tack and resin flow change with conditions, and airborne dust becomes a permanent inclusion defect. Clean layup areas, often with filtered air and controlled access, prevent contamination that would otherwise require scrap or repair. This discipline is part of why a professional shop's parts outperform garage builds, and it connects to the [surface finish quality](/blog/carbon-fiber-surface-finishes/) buyers ultimately see.
+Laminate quality depends on the room as much as the material. Temperature and humidity are controlled because prepreg tack and resin flow change with conditions, and airborne dust becomes a permanent inclusion defect. Clean layup areas, often with filtered air and controlled access, prevent contamination that would otherwise require scrap or repair. This discipline is part of why a professional shop's parts outperform garage builds, and it connects to the [surface finish quality](/carbon-fiber-surface-finishing-coating-service/) buyers ultimately see.
 
 ## Process documentation and first-article qualification
 

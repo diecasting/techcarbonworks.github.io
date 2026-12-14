@@ -1,5 +1,7 @@
 {{- /* head.html — Document head with SEO meta and GEO Schema rendering */ -}}
 {{- $description := .Description | default site.Params.description -}}
+{{- $seoDescription := $description -}}
+{{- with .Params.seo_description -}}{{- $seoDescription = . -}}{{- end -}}
 {{- $robots := "index, follow, max-image-preview:large, max-snippet:-1" -}}
 {{- if or (eq .Kind "taxonomy") (eq .Kind "term") -}}
   {{- $robots = "noindex, follow" -}}
@@ -20,8 +22,10 @@
 {{- end -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ .Title }} | {{ .Site.Title }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}</title>
-<meta name="description" content="{{ $description }}">
+{{ $seoTitle := .Title }}
+{{ with .Params.seo_title }}{{ $seoTitle = . }}{{ end }}
+<title>{{ if .IsHome }}{{ $seoTitle }} | {{ .Site.Title }}{{ else }}{{ $seoTitle }} — {{ .Site.Title }}{{ end }}</title>
+<meta name="description" content="{{ $seoDescription }}">
 {{ with .Keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
 <meta name="author" content="{{ .Site.Params.Author.name }}">
 <meta name="robots" content="{{ $robots }}">
@@ -33,8 +37,8 @@
 {{ partial "seo/hreflang.html" . }}
 
 <!-- Open Graph -->
-<meta property="og:title" content="{{ if .IsHome }}{{ .Title }}{{ else }}{{ .Title }}{{ end }}">
-<meta property="og:description" content="{{ $description }}">
+<meta property="og:title" content="{{ $seoTitle }}">
+<meta property="og:description" content="{{ $seoDescription }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ .Site.Title }}">
 <meta property="og:type" content="{{ if and (eq .Section "blog") (eq .Kind "page") }}article{{ else }}website{{ end }}">
@@ -64,8 +68,8 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ .Title }}">
-<meta name="twitter:description" content="{{ $description }}">
+<meta name="twitter:title" content="{{ $seoTitle }}">
+<meta name="twitter:description" content="{{ $seoDescription }}">
 
 <!-- RSS -->
 {{ with .OutputFormats.Get "RSS" }}<link href="{{ .RelPermalink }}" rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }}">{{ end }}

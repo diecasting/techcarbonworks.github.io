@@ -1,11 +1,13 @@
 ---
 title: "Custom Carbon Fiber Parts Manufacturer & OEM"
+seo_title: "Custom Carbon Fiber Parts Manufacturer"
 lastmod: 2026-12-02
 layout: "landing"
 translationKey: "custom-carbon-fiber-parts-manufacturer"
 hero_image: "/images/custom-carbon-fiber-duct-metal-flanges.webp"
 image_alt: "Custom moulded carbon fiber duct with bonded aluminium mounting flanges"
 description: "Custom carbon fiber parts manufacturer and build-to-print factory in Huizhou since 2013: prepreg molding, CNC machining, ISO 9001 quality and traceability."
+seo_description: "Build-to-print carbon fiber parts made in Huizhou, with prepreg molding, CNC machining and inspection for custom OEM components."
 sections:
   - hero
   - capabilities
